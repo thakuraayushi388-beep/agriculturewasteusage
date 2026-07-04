@@ -1,0 +1,1414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AWU - Agriculture Waste Usage Portal</title>
+    
+    <!-- Separate Stylesheets Linkage -->
+    <link rel="stylesheet" href="variables.css">
+    <link rel="stylesheet" href="animation.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="waste-guide.css">
+    <link rel="stylesheet" href="market.css">
+    <link rel="stylesheet" href="schemes.css">
+    <link rel="stylesheet" href="knowledge.css">
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="feedback.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+
+    <!-- Low Opacity Watermark Background Image Layer -->
+    <div class="bg-overlay-img"></div>
+
+    <!-- Opening Shutter Gate Overlay Screen -->
+    <div class="shutter-container" id="shutter-gate">
+        <div class="shutter-left"></div>
+        <div class="shutter-right"></div>
+        <div class="shutter-center">
+            <img src="logo.png" alt="AWU Logo" class="shutter-logo float-animation">
+            <h1 class="shutter-title">AWU</h1>
+            <p class="shutter-tagline" data-en="From Farm Waste to Smart Solutions" data-hi="खेत के कचरे से स्मार्ट समाधान तक">From Farm Waste to Smart Solutions</p>
+            <div class="shutter-hint" id="shutter-hint" data-en="Scroll or Click to Enter Portal" data-hi="प्रवेश के लिए स्क्रॉल या क्लिक करें">Scroll or Click to Enter Portal</div>
+        </div>
+    </div>
+
+    <!-- Sticky Header Navigation -->
+    <header class="header" id="main-header">
+        <a href="#home" class="logo-container route-btn" data-target="home">
+            <img src="logo.png" alt="AWU Emblem" class="logo-img">
+            <div class="logo-text">
+                <span class="logo-name">AWU Portal</span>
+                <span class="logo-sub" data-en="Department of Agriculture, MP" data-hi="कृषि विभाग, मध्य प्रदेश">Department of Agriculture, MP</span>
+            </div>
+        </a>
+
+        <!-- Hamburger button for mobile menu -->
+        <button class="hamburger" id="mobile-hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <!-- Navbar items -->
+        <nav class="nav-menu" id="nav-menu">
+            <a class="nav-link active" data-target="home" data-en="Home" data-hi="मुख्य पृष्ठ">Home</a>
+            <a class="nav-link" data-target="about" data-en="About" data-hi="हमारे बारे में">About</a>
+            <a class="nav-link" data-target="guide" data-en="Waste Guide" data-hi="कचरा मार्गदर्शिका">Waste Guide</a>
+            <a class="nav-link" data-target="market" data-en="Market Guidance" data-hi="बाजार मार्गदर्शन">Market Guidance</a>
+            <a class="nav-link" data-target="schemes" data-en="Schemes" data-hi="सरकारी योजनाएं">Schemes</a>
+            <a class="nav-link" data-target="knowledge" data-en="Knowledge Hub" data-hi="ज्ञान केंद्र">Knowledge Hub</a>
+            <a class="nav-link" data-target="contact" data-en="Contact" data-hi="संपर्क करें">Contact</a>
+            <a class="nav-link" data-target="feedback" data-en="Feedback" data-hi="प्रतिक्रिया">Feedback</a>
+            
+            <!-- Language Switcher Option -->
+            <div class="lang-switcher" id="lang-switcher">
+                <span>🌐 Hindi</span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- MAIN HOME PAGE SECTION -->
+    <main>
+        <section class="section active" id="home">
+            <!-- Hero Banner -->
+            <div class="hero">
+                <div class="hero-content">
+                    <span class="hero-tag" data-en="National Bio-economy Initiative" data-hi="राष्ट्रीय जैव-अर्थव्यवस्था पहल">National Bio-economy Initiative</span>
+                    <h1 class="hero-title" data-en="Agricultural Waste is Not Waste – It is a Valuable Resource" data-hi="कृषि अवशेष कचरा नहीं – यह एक मूल्यवान संसाधन है">Agricultural Waste is Not Waste – It is a Valuable Resource</h1>
+                    <p class="hero-description" data-en="Welcome to the official Agriculture Waste Usage Portal. Our mission is to empower farmers across Madhya Pradesh to transition crop, vegetable, and fruit residue into profitable materials, bio-gas, organic composts, and green energy solutions." data-hi="कृषि अपशिष्ट उपयोग पोर्टल पर आपका स्वागत है। हमारा उद्देश्य मध्य प्रदेश के किसानों को फसल, सब्जी और फलों के अवशेषों को लाभदायक सामग्री, बायोगैस, जैविक खाद और हरित ऊर्जा समाधानों में बदलने के लिए सशक्त बनाना है।">Welcome to the official Agriculture Waste Usage Portal. Our mission is to empower farmers across Madhya Pradesh to transition crop, vegetable, and fruit residue into profitable materials, bio-gas, organic composts, and green energy solutions.</p>
+                    <div class="hero-buttons">
+                        <a href="#guide" class="btn btn-primary route-btn" data-target="guide" data-en="Explore Waste Guide" data-hi="कचरा मार्गदर्शिका देखें">Explore Waste Guide</a>
+                        <a href="#about" class="btn btn-secondary route-btn" data-target="about" data-en="Learn More" data-hi="अधिक जानें">Learn More</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Highlights Card Grid -->
+            <div class="highlights-section">
+                <div class="container">
+                    <h2 class="section-title" data-en="Core Deliverables" data-hi="मुख्य घटक">Core Deliverables</h2>
+                    <p class="section-subtitle" data-en="Transforming agrarian residues into smart commercial assets through four primary pillars." data-hi="चार मुख्य स्तंभों के माध्यम से कृषि अवशेषों को स्मार्ट व्यावसायिक संपत्तियों में बदलना।">Transforming agrarian residues into smart commercial assets through four primary pillars.</p>
+                    
+                    <div class="highlights-grid">
+                        <div class="highlight-card hover-card route-btn" data-target="guide">
+                            <div class="highlight-icon-wrapper">🌱</div>
+                            <h3 class="highlight-title" data-en="Waste Identification" data-hi="कचरा पहचान">Waste Identification</h3>
+                            <p class="highlight-desc" data-en="Learn to classify crop stalks, vegetable pomace, and fruit trees into structural categories for proper handling." data-hi="उचित प्रबंधन के लिए फसल की डंठल, सब्जी के अवशेष और फलों के पेड़ों को संरचनात्मक श्रेणियों में वर्गीकृत करना सीखें।">Learn to classify crop stalks, vegetable pomace, and fruit trees into structural categories for proper handling.</p>
+                        </div>
+                        
+                        <div class="highlight-card hover-card route-btn" data-target="market">
+                            <div class="highlight-icon-wrapper">⚙️</div>
+                            <h3 class="highlight-title" data-en="Smart Utilization" data-hi="स्मार्ट उपयोग">Smart Utilization</h3>
+                            <p class="highlight-desc" data-en="Discover techniques to convert waste into vermicompost, eco-tableware, bio-fuel, and handloom fabrics." data-hi="कचरे को केंचुआ खाद, पर्यावरण के अनुकूल बर्तनों, जैव-ईंधन और हथकरघा कपड़ों में बदलने की तकनीकों की खोज करें।">Discover techniques to convert waste into vermicompost, eco-tableware, bio-fuel, and handloom fabrics.</p>
+                        </div>
+                        
+                        <div class="highlight-card hover-card route-btn" data-target="schemes">
+                            <div class="highlight-icon-wrapper">🏛️</div>
+                            <h3 class="highlight-title" data-en="Government Support" data-hi="सरकारी सहायता">Government Support</h3>
+                            <p class="highlight-desc" data-en="Access financial subsidies up to 80% on crop residue machinery and biofuel manufacturing setup support." data-hi="फसल अवशेष प्रबंधन मशीनरी और जैव ईंधन निर्माण सेटअप सहायता पर 80% तक वित्तीय सब्सिडी प्राप्त करें।">Access financial subsidies up to 80% on crop residue machinery and biofuel manufacturing setup support.</p>
+                        </div>
+                        
+                        <div class="highlight-card hover-card route-btn" data-target="knowledge">
+                            <div class="highlight-icon-wrapper">📚</div>
+                            <h3 class="highlight-title" data-en="Sustainable Farming" data-hi="सतत खेती">Sustainable Farming</h3>
+                            <p class="highlight-desc" data-en="Eradicate stubble burning (Parali) practices to improve soil organic carbon structure and combat air pollution." data-hi="मिट्टी के जैविक कार्बन में सुधार करने और वायु प्रदूषण से निपटने के लिए पराली जलाने की प्रथाओं को समाप्त करें।">Eradicate stubble burning (Parali) practices to improve soil organic carbon structure and combat air pollution.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Agriculture Showcase Images Row -->
+            <div class="showcase-section">
+                <div class="container">
+                    <h2 class="section-title" data-en="Agrarian Bio-Innovation" data-hi="कृषि जैव-नवाचार">Agrarian Bio-Innovation</h2>
+                    <p class="section-subtitle" data-en="Real-world photographic representation of eco-friendly farming practices and processing operations." data-hi="पर्यावरण के अनुकूल कृषि पद्धतियों और प्रसंस्करण संचालन का वास्तविक फोटोग्राफिक प्रतिनिधित्व।">Real-world photographic representation of eco-friendly farming practices and processing operations.</p>
+                    
+                    <div class="showcase-grid">
+                        <div class="showcase-card">
+                           <a href="https://www.compostmagazine.com/aerobic-composting/" target="_blank"> <img src="https://greenconnect.in/wp-content/uploads/2024/12/77-1536x864.jpg" alt="Compost Process" class="showcase-img"></a>
+                            <div class="showcase-overlay">
+                                <span class="showcase-tag" data-en="Composting" data-hi="जैविक खाद">Composting</span>
+                                <h4 class="showcase-title" data-en="Organic Aerobic Composting" data-hi="जैविक वायवीय खाद निर्माण">Organic Aerobic Composting</h4>
+                                <p class="showcase-desc" data-en="Returning rich nitrogen and potassium nutrients back to rural farming soil." data-hi="ग्रामीण कृषि मिट्टी में समृद्ध नाइट्रोजन और पोटेशियम पोषक तत्वों को वापस लाना।">Returning rich nitrogen and potassium nutrients back to rural farming soil.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="showcase-card">
+                            <a href="https://www.sciencedirect.com/science/article/abs/pii/S0960148125023456" target="_blank"><img src="smart_identifier_mock.jpg" alt="Crop Straw" class="showcase-img"></a>
+                            <div class="showcase-overlay">
+                                <span class="showcase-tag" data-en="Biofuel" data-hi="जैव ईंधन">Biofuel</span>
+                                <h4 class="showcase-title" data-en="Biomass Stalk Pelletization" data-hi="बायोमास पेलेट निर्माण">Biomass Stalk Pelletization</h4>
+                                <p class="showcase-desc" data-en="Processing mustard straw and stalks into solid high-energy industrial heating fuel." data-hi="सरसों के भूसे और डंठल को ठोस उच्च ऊर्जा वाले औद्योगिक हीटिंग ईंधन में बदलना।">Processing mustard straw and stalks into solid high-energy industrial heating fuel.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="showcase-card">
+                            <a href="https://www.sciencedirect.com/science/chapter/edited-volume/abs/pii/B9780443302374000053" target="_blank"><img src="https://panorama.solutions/sites/default/files/2025-10/S1_M_P1.jpg" alt="Eco Fields" class="showcase-img"></a>
+                            <div class="showcase-overlay">
+                                <span class="showcase-tag" data-en="Eco-Materials" data-hi="इको-सामग्री">Eco-Materials</span>
+                                <h4 class="showcase-title" data-en="Banana Fiber Extraction" data-hi="केला फाइबर निष्कर्षण">Banana Fiber Extraction</h4>
+                                <p class="showcase-desc" data-en="Spinning tough pseudo-stem outer layers into organic handicrafts and handloom yarn." data-hi="कठोर स्यूडो-स्टेम बाहरी परतों को जैविक हस्तशिल्प और हथकरघा सूत में कातना।">Spinning tough pseudo-stem outer layers into organic handicrafts and handloom yarn.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="section" id="about">
+            <div class="container">
+                <h2 class="section-title" data-en="About The Portal" data-hi="पोर्टल के बारे में">About The Portal</h2>
+                <p class="section-subtitle" data-en="Leading the path toward eco-conscious agricultural transformation in Madhya Pradesh." data-hi="मध्य प्रदेश में पर्यावरण-जागरूक कृषि परिवर्तन की ओर मार्ग प्रशस्त करना।">Leading the path toward eco-conscious agricultural transformation in Madhya Pradesh.</p>
+                
+                <div class="about-intro-grid">
+                    <div class="about-intro-text">
+                        <h3 data-en="What is Agricultural Waste?" data-hi="कृषि अपशिष्ट क्या है?">What is Agricultural Waste?</h3>
+                        <p data-en="Agricultural waste encompasses all organic residues left behind after crop harvesting, orchard trimming, and vegetable processing operations. Rather than burning or dumping these materials, our portal facilitates the knowledge and industry linkages to recycle them into compost, eco-packaging, structural boards, and green biofuels." data-hi="कृषि अपशिष्ट में फसल कटाई, बाग की छंटाई और सब्जी प्रसंस्करण कार्यों के बाद बचे सभी जैविक अवशेष शामिल हैं। इन सामग्रियों को जलाने या डंप करने के बजाय, हमारा पोर्टल उन्हें खाद, पर्यावरण के अनुकूल पैकेजिंग, संरचनात्मक बोर्डों और हरित जैव ईंधन में रीसायकल करने के लिए ज्ञान और उद्योग संबंधों की सुविधा प्रदान करता है।">Agricultural waste encompasses all organic residues left behind after crop harvesting, orchard trimming, and vegetable processing operations. Rather than burning or dumping these materials, our portal facilitates the knowledge and industry linkages to recycle them into compost, eco-packaging, structural boards, and green biofuels.</p>
+                        <p data-en="Backed by the Government of Madhya Pradesh, this platform serves as a digital bridge between rural farmers, bio-processing industries, university researchers, and government schemes, promoting a circular bio-economy." data-hi="मध्य प्रदेश सरकार द्वारा समर्थित, यह मंच ग्रामीण किसानों, जैव-प्रसंस्करण उद्योगों, विश्वविद्यालय शोधकर्ताओं और सरकारी योजनाओं के बीच एक डिजिटल सेतु के रूप में कार्य करता है, जो एक चक्रीय जैव-अर्थव्यवस्था को बढ़ावा देता है।">Backed by the Government of Madhya Pradesh, this platform serves as a digital bridge between rural farmers, bio-processing industries, university researchers, and government schemes, promoting a circular bio-economy.</p>
+                    </div>
+                    <div class="about-intro-img-wrapper">
+                        <img src="photo1.png" alt="Farmers Field" class="about-intro-img">
+                    </div>
+                </div>
+
+                <!-- Category Taxonomy Grid -->
+                <div class="about-taxonomy">
+                    <h3 class="section-title" data-en="Residue Classification" data-hi="अवशेष वर्गीकरण">Residue Classification</h3>
+                    <p class="section-subtitle" data-en="A taxonomy of common agricultural residues managed under our reuse framework." data-hi="हमारे पुन: उपयोग ढांचे के तहत प्रबंधित सामान्य कृषि अवशेषों का वर्गीकरण।">A taxonomy of common agricultural residues managed under our reuse framework.</p>
+                    
+                    <div class="taxonomy-grid">
+                        <div class="taxonomy-card">
+                            <div class="taxonomy-title-wrapper">
+                                <span class="taxonomy-icon">🌾</span>
+                                <h4 class="taxonomy-title" data-en="Crop Waste" data-hi="फसल अवशेष">Crop Waste</h4>
+                            </div>
+                            <ul class="taxonomy-list">
+                                <li class="taxonomy-item" data-en="Wheat Straw (Bhusa)" data-hi="गेंहू का भूसा">Wheat Straw (Bhusa)</li>
+                                <li class="taxonomy-item" data-en="Rice Straw (Parali)" data-hi="धान की पराली">Rice Straw (Parali)</li>
+                                <li class="taxonomy-item" data-en="Soybean Residue" data-hi="सोयाबीन का अवशेष">Soybean Residue</li>
+                                <li class="taxonomy-item" data-en="Cotton Stalk" data-hi="कपास की डंठल">Cotton Stalk</li>
+                                <li class="taxonomy-item" data-en="Sugarcane Bagasse" data-hi="गन्ने की खोई">Sugarcane Bagasse</li>
+                                <li class="taxonomy-item" data-en="Maize Stalk" data-hi="मक्के की डंठल">Maize Stalk</li>
+                                <li class="taxonomy-item" data-en="Mustard Stalk" data-hi="सरसों की डंठल">Mustard Stalk</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="taxonomy-card">
+                            <div class="taxonomy-title-wrapper">
+                                <span class="taxonomy-icon">🥦</span>
+                                <h4 class="taxonomy-title" data-en="Vegetable Waste" data-hi="सब्जी अवशेष">Vegetable Waste</h4>
+                            </div>
+                            <ul class="taxonomy-list">
+                                <li class="taxonomy-item" data-en="Potato Skin & Starch" data-hi="आलू के छिलके और स्टार्च">Potato Skin & Starch</li>
+                                <li class="taxonomy-item" data-en="Onion Skins & Bulbs" data-hi="प्याज के छिलके और कंद">Onion Skins & Bulbs</li>
+                                <li class="taxonomy-item" data-en="Tomato Skins & Seeds" data-hi="टमाटर के छिलके और बीज">Tomato Skins & Seeds</li>
+                                <li class="taxonomy-item" data-en="Cabbage Outer Leaves" data-hi="पत्तागोभी की बाहरी पत्तियां">Cabbage Outer Leaves</li>
+                                <li class="taxonomy-item" data-en="Cauliflower Stems" data-hi="फूलगोभी के तने">Cauliflower Stems</li>
+                                <li class="taxonomy-item" data-en="Brinjal Stems & Pulp" data-hi="बैंगन के तने और गूदा">Brinjal Stems & Pulp</li>
+                                <li class="taxonomy-item" data-en="Chilli Powder & Stems" data-hi="मिर्च के डंठल और पाउडर">Chilli Powder & Stems</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="taxonomy-card">
+                            <div class="taxonomy-title-wrapper">
+                                <span class="taxonomy-icon">🌴</span>
+                                <h4 class="taxonomy-title" data-en="Fruit Waste" data-hi="फल अवशेष">Fruit Waste</h4>
+                            </div>
+                            <ul class="taxonomy-list">
+                                <li class="taxonomy-item" data-en="Banana Pseudo-Stems" data-hi="केले के स्यूडो-स्टेम">Banana Pseudo-Stems</li>
+                                <li class="taxonomy-item" data-en="Mango Kernels & Twigs" data-hi="आम की गुठली और टहनियां">Mango Kernels & Twigs</li>
+                                <li class="taxonomy-item" data-en="Orange Peels & Twigs" data-hi="संतरे के छिलके और टहनियां">Orange Peels & Twigs</li>
+                                <li class="taxonomy-item" data-en="Papaya Stems & Leaves" data-hi="पपीते के तने और पत्तियां">Papaya Stems & Leaves</li>
+                                <li class="taxonomy-item" data-en="Pomegranate Peels" data-hi="अनार के छिलके">Pomegranate Peels</li>
+                                <li class="taxonomy-item" data-en="Coconut Husk & Shells" data-hi="नारियल की जटा और छिलके">Coconut Husk & Shells</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Challenges Area -->
+                <div class="about-challenges">
+                    <h3 class="section-title" data-en="Current Agrarian Challenges" data-hi="वर्तमान कृषि चुनौतियां">Current Agrarian Challenges</h3>
+                    <p class="section-subtitle" data-en="Understanding key obstacles that we aim to resolve through structural interventions." data-hi="उन प्रमुख बाधाओं को समझना जिन्हें हम संरचनात्मक हस्तक्षेपों के माध्यम से हल करना चाहते हैं।">Understanding key obstacles that we aim to resolve through structural interventions.</p>
+                    
+                    <div class="challenges-grid">
+                        <div class="challenge-card">
+                            <div class="challenge-icon">🔥</div>
+                            <h4 class="challenge-title" data-en="Waste Burning" data-hi="कचरा जलाना">Waste Burning</h4>
+                            <p class="challenge-desc" data-en="Indiscriminate field burning of paddy parali and stalks destroys soil microbes and leads to heavy respiratory health hazards." data-hi="धान की पराली और डंठल को अंधाधुंध जलाने से मिट्टी के सूक्ष्मजीव नष्ट हो जाते हैं और सांस संबंधी गंभीर बीमारियां होती हैं।">Indiscriminate field burning of paddy parali and stalks destroys soil microbes and leads to heavy respiratory health hazards.</p>
+                        </div>
+                        
+                        <div class="challenge-card">
+                            <div class="challenge-icon">💨</div>
+                            <h4 class="challenge-title" data-en="Smog & Pollution" data-hi="धुंध और प्रदूषण">Smog & Pollution</h4>
+                            <p class="challenge-desc" data-en="Agrarian emissions contribute to seasonal smog clouds, impacting urban atmospheres and elevating global greenhouse warming indicators." data-hi="कृषि उत्सर्जन मौसमी धुंध में योगदान देता है, जिससे शहरी वातावरण प्रभावित होता है और वैश्विक ग्रीनहाउस प्रभाव बढ़ता है।">Agrarian emissions contribute to seasonal smog clouds, impacting urban atmospheres and elevating global greenhouse warming indicators.</p>
+                        </div>
+                        
+                        <div class="challenge-card">
+                            <div class="challenge-icon">🚫</div>
+                            <h4 class="challenge-title" data-en="Lack of Awareness" data-hi="जागरूकता की कमी">Lack of Awareness</h4>
+                            <p class="challenge-desc" data-en="Farmers often lack access to compost methods, fiber decortication processes, and government subsidy registration mechanisms." data-hi="किसानों के पास अक्सर जैविक खाद बनाने की विधियों, फाइबर निकालने की प्रक्रियाओं और सरकारी सब्सिडी पंजीकरण तंत्र की जानकारी नहीं होती है।">Farmers often lack access to compost methods, fiber decortication processes, and government subsidy registration mechanisms.</p>
+                        </div>
+                        
+                        <div class="challenge-card">
+                            <div class="challenge-icon">📉</div>
+                            <h4 class="challenge-title" data-en="Poor Market Data" data-hi="खराब बाजार जानकारी">Poor Market Data</h4>
+                            <p class="challenge-desc" data-en="A highly fragmented supply chain makes it difficult for farmers to connect directly with industrial buyers and biomass plants." data-hi="एक अत्यधिक खंडित आपूर्ति श्रृंखला किसानों के लिए औद्योगिक खरीदारों और बायोमास संयंत्रों से सीधे जुड़ना कठिन बनाती है।">A highly fragmented supply chain makes it difficult for farmers to connect directly with industrial buyers and biomass plants.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mission & Vision Section -->
+                <div class="about-mission">
+                    <h3 class="section-title" data-en="Our Strategic Commitments" data-hi="हमारी रणनीतिक प्रतिबद्धताएं">Our Strategic Commitments</h3>
+                    <div class="mission-grid">
+                        <div class="mission-item">
+                            <div class="mission-icon">📢</div>
+                            <div class="mission-content">
+                                <h4 data-en="Residue Recycling Campaigns" data-hi="अवशेष पुनर्चक्रण अभियान">Residue Recycling Campaigns</h4>
+                                <p data-en="Educate and train rural communities on aerobic composting, silage feed preparation, and commercial fiber weaving." data-hi="ग्रामीण समुदायों को वायवीय खाद बनाने, साइलेज चारा तैयार करने और व्यावसायिक फाइबर बुनाई पर शिक्षित और प्रशिक्षित करना।">Educate and train rural communities on aerobic composting, silage feed preparation, and commercial fiber weaving.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="mission-item">
+                            <div class="mission-icon">⚙️</div>
+                            <div class="mission-content">
+                                <h4 data-en="Industrial Feedstock Supply" data-hi="औद्योगिक फीडस्टॉक आपूर्ति">Industrial Feedstock Supply</h4>
+                                <p data-en="Connect biomass boilers, paper manufacturing mills, and biofuel developers directly to rural collector cooperatives." data-hi="बायोमास बॉयलरों, कागज निर्माण मिलों और जैव ईंधन डेवलपर्स को सीधे ग्रामीण संग्रह सहकारी समितियों से जोड़ना।">Connect biomass boilers, paper manufacturing mills, and biofuel developers directly to rural collector cooperatives.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="mission-item">
+                            <div class="mission-icon">💰</div>
+                            <div class="mission-content">
+                                <h4 data-en="Subsidized Machinery Access" data-hi="सब्सिडी वाली मशीनरी तक पहुंच">Subsidized Machinery Access</h4>
+                                <p data-en="Facilitate applications for tractor-mounted balers, mulchers, shredders, and fiber decorticators via state programs." data-hi="राज्य कार्यक्रमों के माध्यम से ट्रैक्टर-माउंटेड बेलर, मल्चर, श्रेडर और फाइबर डिकॉर्टिकेटर के लिए आवेदनों की सुविधा प्रदान करना।">Facilitate applications for tractor-mounted balers, mulchers, shredders, and fiber decorticators via state programs.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="mission-item">
+                            <div class="mission-icon">🍀</div>
+                            <div class="mission-content">
+                                <h4 data-en="Promoting Soil Carbon Security" data-hi="मिट्टी कार्बन सुरक्षा को बढ़ावा देना">Promoting Soil Carbon Security</h4>
+                                <p data-en="Incorporate nutrient-rich crop residues back to the fields to elevate soil organic carbon indices and moisture retention capacity." data-hi="मिट्टी के जैविक कार्बन सूचकांकों और नमी बनाए रखने की क्षमता को बढ़ाने के लिए पोषक तत्वों से भरपूर फसल अवशेषों को वापस खेतों में मिलाना।">Incorporate nutrient-rich crop residues back to the fields to elevate soil organic carbon indices and moisture retention capacity.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Importance Summary statement -->
+                <div class="about-importance">
+                    <h3 data-en="Why This Portal Matters" data-hi="यह पोर्टल क्यों महत्वपूर्ण है">Why This Portal Matters</h3>
+                    <p data-en="By transitioning from burning crops to reusing residue, we reduce carbon particulate pollution, enrich Madhya Pradesh agricultural soils, secure additional household revenues for smallholders, and drive domestic manufacturing dependencies toward green, bio-based raw materials. Together, we fulfill the vision of 'From Farm Waste to Smart Solutions'." data-hi="फसलों को जलाने के बजाय उनके अवशेषों के पुन: उपयोग से हम कार्बन कणों के प्रदूषण को कम करते हैं, मध्य प्रदेश की कृषि मिट्टी को समृद्ध करते हैं, छोटे किसानों के लिए अतिरिक्त घरेलू आय सुरक्षित करते हैं, और घरेलू विनिर्माण को हरित, जैव-आधारित कच्चे माल की ओर प्रेरित करते हैं। साथ मिलकर, हम 'खेत के कचरे से स्मार्ट समाधान तक' के दृष्टिकोण को पूरा करते हैं।">By transitioning from burning crops to reusing residue, we reduce carbon particulate pollution, enrich Madhya Pradesh agricultural soils, secure additional household revenues for smallholders, and drive domestic manufacturing dependencies toward green, bio-based raw materials. Together, we fulfill the vision of 'From Farm Waste to Smart Solutions'.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- WASTE GUIDE SECTION -->
+        <section class="section" id="guide">
+            <div class="container">
+                <h2 class="section-title" data-en="Agricultural Waste Guide" data-hi="कृषि अपशिष्ट मार्गदर्शिका">Agricultural Waste Guide</h2>
+                <p class="section-subtitle" data-en="Select a classification category to view specific crop or plant residues, recycling paths, and use cases." data-hi="विशिष्ट फसल अवशेषों, पुनर्चक्रण मार्गों और उपयोग के मामलों को देखने के लिए एक वर्गीकरण श्रेणी का चयन करें।">Select a classification category to view specific crop or plant residues, recycling paths, and use cases.</p>
+                
+                <!-- Category Tab buttons -->
+                <div class="guide-tabs">
+                    <button class="guide-tab-btn active" data-category="crop">
+                        <span>🌾</span> <span data-en="Crop Waste" data-hi="फसल अवशेष">Crop Waste</span>
+                    </button>
+                    <button class="guide-tab-btn" data-category="vegetable">
+                        <span>🥦</span> <span data-en="Vegetable Waste" data-hi="सब्जी अवशेष">Vegetable Waste</span>
+                    </button>
+                    <button class="guide-tab-btn" data-category="fruit">
+                        <span>🌴</span> <span data-en="Fruit Waste" data-hi="फल अवशेष">Fruit Waste</span>
+                    </button>
+                </div>
+
+                <!-- 1. Crop Waste Items Container -->
+                <div class="guide-items-container active" id="crop-waste-container">
+                    <div class="guide-card" data-item-id="wheat_straw">
+                        <div class="guide-card-img-wrapper">
+                            <img src="https://media.istockphoto.com/photos/chaff-and-wheat-picture-id827662900?k=20&m=827662900&s=612x612&w=0&h=D0FceOI7u-5ETowLIwLX2HsWrPPzCdia_gwkMf2v1Ww=" alt="Wheat Straw" class="guide-card-img">
+                        </div>
+                        <div class="guide-card-content">
+                            <h4 class="guide-card-title" data-en="Wheat Straw" data-hi="गेंहू का भूसा">Wheat Straw</h4>
+                            <p class="guide-card-subtitle" data-en="Residue after grain harvest" data-hi="अनाज की कटाई के बाद अवशेष">Residue after grain harvest</p>
+                            <span class="guide-card-hint" data-en="View Recycles →" data-hi="पुनर्चक्रण देखें →">View Recycles →</span>
+                        </div>
+                    </div>
+                    
+                    <div class="guide-card" data-item-id="rice_straw">
+                        <div class="guide-card-img-wrapper">
+                            <img src="https://www.eiriindia.org/image/cache/catalog/blog-banner/Rice-Husk-and-Rice-Ash---Agricultural-Waste-ByProducts-1140x600h.jpg" alt="Rice Straw" class="guide-card-img">
+                        </div>
+                        <div class="guide-card-content">
+                            <h4 class="guide-card-title" data-en="Rice Straw (Parali)" data-hi="धान की पराली">Rice Straw (Parali)</h4>
+                            <p class="guide-card-subtitle" data-en="Paddy crop stalk stubble" data-hi="धान की फसल के तने और ठूंठ">Paddy crop stalk stubble</p>
+                            <span class="guide-card-hint" data-en="View Recycles →" data-hi="पुनर्चक्रण देखें →">View Recycles →</span>
+                        </div>
+                    </div>
+                    
+                    <div class="guide-card" data-item-id="soybean_residue">
+                        <div class="guide-card-img-wrapper">
+                            <img src="https://thumbs.dreamstime.com/z/soyabean-tree-kds-veriety-soyabean-tree-kds-veriety-269758329.jpg" alt="Soybean Straw" class="guide-card-img">
+                        </div>
+                        <div class="guide-card-content">
+                            <h4 class="guide-card-title" data-en="Soybean Residue" data-hi="सोयाबीन का अवशेष">Soybean Residue</h4>
+                            <p class="guide-card-subtitle" data-en="Stalks and pods residue" data-hi="डंठल और फलियों के अवशेष">Stalks and pods residue</p>
+                            <span class="guide-card-hint" data-en="View Recycles →" data-hi="पुनर्चक्रण देखें →">View Recycles →</span>
+                        </div>
+                    </div>
+                    
+                    <div class="guide-card" data-item-id="cotton_stalk">
+                        <div class="guide-card-img-wrapper">
+                            <img src="https://tse4.mm.bing.net/th/id/OIP.hYTzKrJaCnB8KQAB924x9wHaE7?pid=Api&P=0&h=180" alt="Cotton Stalk" class="guide-card-img">
+                        </div>
+                        <div class="guide-card-content">
+                            <h4 class="guide-card-title" data-en="Cotton Stalk" data-hi="कपास की डंठल">Cotton Stalk</h4>
+                            <p class="guide-card-subtitle" data-en="Woody stems post harvesting" data-hi="कटाई के बाद की लकड़ी जैसी डंठल">Woody stems post harvesting</p>
+                            <span class="guide-card-hint" data-en="View Recycles →" data-hi="पुनर्चक्रण देखें →">View Recycles →</span>
+                        </div>
+                    </div>
+                    
+                    <div class="guide-card" data-item-id="sugarcane_bagasse">
+                        <div class="guide-card-img-wrapper">
+                            <img src="https://ecology.news/wp-content/uploads/sites/344/2018/10/Alternative-Natural-Plant-Background-Bagasse-Biodiesel-Bioenergy.jpg" alt="Sugarcane Bagasse" class="guide-card-img">
+                        </div>
+                        <div class="guide-card-content">
+                            <h4 class="guide-card-title" data-en="Sugarcane Bagasse" data-hi="गन्ने की खोई">Sugarcane Bagasse</h4>
+                            <p class="guide-card-subtitle" data-en="Fibrous pulpy residue" data-hi="रेशेदार गूदेदार अवशेष">Fibrous pulpy residue</p>
+                            <span class="guide-card-hint" data-en="View Recycles →" data-hi="पुनर्चक्रण देखें →">View Recycles →</span>
+                        </div>
+                    </div>
+                    
+                    <div class="guide-card" data-item-id="maize_stalk">
+                        <div class="guide-card-img-wrapper">
+                            <img src="https://img.freepik.com/premium-photo/backlit-ripe-corn-maize-stalks-field-ready-harvest_571379-3215.jpg" alt="Maize Stalk" class="guide-card-img">
+                        </div>
+                        <div class="guide-card-content">
+                            <h4 class="guide-card-title" data-en="Maize Stalk" data-hi="मक्के की डंठल">Maize Stalk</h4>
+                            <p class="guide-card-subtitle" data-en="Stems left after cob harvesting" data-hi="भुट्टे की कटाई के बाद बचे तने">Stems left after cob harvesting</p>
+                            <span class="guide-card-hint" data-en="View Recycles →" data-hi="पुनर्चक्रण देखें →">View Recycles →</span>
+                        </div>
+                    </div>
+                    
+                    <div class="guide-card" data-item-id="mustard_stalk">
+                        <div class="guide-card-img-wrapper">
+                            <img src="https://tse1.mm.bing.net/th/id/OIP.6kanoOu9KFDczJn7LQrsgQHaE7?pid=Api&P=0&h=180" alt="Mustard Stalk" class="guide-card-img">
+                        </div>
+                        <div class="guide-card-content">
+                            <h4 class="guide-card-title" data-en="Mustard Stalk" data-hi="सरसों की डंठल">Mustard Stalk</h4>
+                            <p class="guide-card-subtitle" data-en="Calorific biomass stems" data-hi="उच्च ऊर्जा वाले बायोमास तने">Calorific biomass stems</p>
+                            <span class="guide-card-hint" data-en="View Recycles →" data-hi="पुनर्चक्रण देखें →">View Recycles →</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. Vegetable Waste Items Container -->
+                <div class="guide-items-container" id="vegetable-waste-container">
+                    <div class="guide-card" data-item-id="potato">
+                        <div class="guide-card-img-wrapper">
+                            <img src="bg_farm.png" alt="Potato Waste" class="guide-card-img">
+                        </div>
+                        <div class="guide-card-content">
+                            <h4 class="guide-card-title" data-en="Potato Waste" data-hi="आलू का कचरा">Potato Waste</h4>
+                            <p class="guide-card-subtitle" data-en="Peels & processing rejects" data-hi="छिलके और प्रसंस्करण अपशिष्ट">Peels & processing rejects</p>
+                            <span class="guide-card-hint" data-en="View Recycles →" data-hi="पुनर्चक्रण देखें →">View Recycles →</span>
+                        </div>
+                    </div>
+                    
+                    <div class="guide-card" data-item-id="onion">
+                        <div class="guide-card-img-wrapper">
+                            <img src="hero_bg.png" alt="Onion Waste" class="guide-card-img">
+                        </div>
+                        <div class="guide-card-content">
+                            <h4 class="guide-card-title" data-en="Onion Waste" data-hi="प्याज का कचरा">Onion Waste</h4>
+                            <p class="guide-card-subtitle" data-en="Skins and damaged bulbs" data-hi="छिलके और क्षतिग्रस्त कंद">Skins and damaged bulbs</p>
+                            <span class="guide-card-hint" data-en="View Recycles →" data-hi="पुनर्चक्रण देखें →">View Recycles →</span>
+                        </div>
+                    </div>
+                    
+                    <div class="guide-card" data-item-id="tomato">
+                        <div class="guide-card-img-wrapper">
+                            <img src="smart_identifier_mock.jpg" alt="Tomato Pomace" class="guide-card-img">
+                        </div>
+                        <div class="guide-card-content">
+                            <h4 class="guide-card-title" data-en="Tomato Waste" data-hi="टमाटर का कचरा">Tomato Waste</h4>
+                            <p class="guide-card-subtitle" data-en="Factory pomace, skins & seeds" data-hi="फैक्ट्री अवशेष, छिलके और बीज">Factory pomace, skins & seeds</p>
+                            <span class="guide-card-hint" data-en="View Recycles →" data-hi="पुनर्चक्रण देखें →">View Recycles →</span>
+                        </div>
+                    </div>
+                    
+                    <div class="guide-card" data-item-id="cabbage">
+                        <div class="guide-card-img-wrapper">
+                            <img src="bg_farm.png" alt="Cabbage Leaves" class="guide-card-img">
+                        </div>
+                        <div class="guide-card-content">
+                            <h4 class="guide-card-title" data-en="Cabbage Waste" data-hi="पत्तागोभी का कचरा">Cabbage Waste</h4>
+                            <p class="guide-card-subtitle" data-en="Outer leaves & stems" data-hi="बाहरी पत्तियां और तने">Outer leaves & stems</p>
+                            <span class="guide-card-hint" data-en="View Recycles →" data-hi="पुनर्चक्रण देखें →">View Recycles →</span>
+                        </div>
+                    </div>
+                    
+                    <div class="guide-card" data-item-id="cauliflower">
+                        <div class="guide-card-img-wrapper">
+                            <img src="hero_bg.png" alt="Cauliflower Waste" class="guide-card-img">
+                        </div>
+                        <div class="guide-card-content">
+                            <h4 class="guide-card-title" data-en="Cauliflower Waste" data-hi="फूलगोभी का कचरा">Cauliflower Waste</h4>
+                            <p class="guide-card-subtitle" data-en="Outer leaves & stalks" data-hi="बाहरी पत्तियां और डंठल">Outer leaves & stalks</p>
+                            <span class="guide-card-hint" data-en="View Recycles →" data-hi="पुनर्चक्रण देखें →">View Recycles →</span>
+                        </div>
+                    </div>
+                    
+                    <div class="guide-card" data-item-id="brinjal">
+                        <div class="guide-card-img-wrapper">
+                            <img src="smart_identifier_mock.jpg" alt="Brinjal Waste" class="guide-card-img">
+                        </div>
+                        <div class="guide-card-content">
+                            <h4 class="guide-card-title" data-en="Brinjal Waste" data-hi="बैंगन का कचरा">Brinjal Waste</h4>
+                            <p class="guide-card-subtitle" data-en="Damaged stalks and pulps" data-hi="क्षतिग्रस्त डंठल और गूदा">Damaged stalks and pulps</p>
+                            <span class="guide-card-hint" data-en="View Recycles →" data-hi="पुनर्चक्रण देखें →">View Recycles →</span>
+                        </div>
+                    </div>
+                    
+                    <div class="guide-card" data-item-id="chilli">
+                        <div class="guide-card-img-wrapper">
+                            <img src="bg_farm.png" alt="Chilli stems" class="guide-card-img">
+                        </div>
+                        <div class="guide-card-content">
+                            <h4 class="guide-card-title" data-en="Chilli Waste" data-hi="मिर्च का कचरा">Chilli Waste</h4>
+                            <p class="guide-card-subtitle" data-en="Stems and rejected dust" data-hi="डंठल और खारिज मिर्च पाउडर">Stems and rejected dust</p>
+                            <span class="guide-card-hint" data-en="View Recycles →" data-hi="पुनर्चक्रण देखें →">View Recycles →</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. Fruit Waste Items Container -->
+                <div class="guide-items-container" id="fruit-waste-container">
+                    <div class="guide-card" data-item-id="banana_plant">
+                        <div class="guide-card-img-wrapper">
+                            <!-- Banana Pseudo-stem image used. No banana fruits shown as instructed. -->
+                            <img src="bg_farm.png" alt="Banana Pseudo-Stem" class="guide-card-img">
+                        </div>
+                        <div class="guide-card-content">
+                            <h4 class="guide-card-title" data-en="Banana Plant" data-hi="केले का पौधा">Banana Plant</h4>
+                            <p class="guide-card-subtitle" data-en="Pseudo-stem fibrous stalks" data-hi="तने और पत्तियों के रेशेदार डंठल">तने और पत्तियों के रेशेदार डंठल</p>
+                            <span class="guide-card-hint" data-en="View Recycles →" data-hi="पुनर्चक्रण देखें →">View Recycles →</span>
+                        </div>
+                    </div>
+                    
+                    <div class="guide-card" data-item-id="mango_tree">
+                        <div class="guide-card-img-wrapper">
+                            <img src="hero_bg.png" alt="Mango Orchard Twigs" class="guide-card-img">
+                        </div>
+                        <div class="guide-card-content">
+                            <h4 class="guide-card-title" data-en="Mango Tree" data-hi="आम का पेड़">Mango Tree</h4>
+                            <p class="guide-card-subtitle" data-en="Pruned twigs & seed kernels" data-hi="छंटाई की टहनियां और गुठलियां">छंटाई की टहनियां और गुठलियां</p>
+                            <span class="guide-card-hint" data-en="View Recycles →" data-hi="पुनर्चक्रण देखें →">View Recycles →</span>
+                        </div>
+                    </div>
+                    
+                    <div class="guide-card" data-item-id="orange_tree">
+                        <div class="guide-card-img-wrapper">
+                            <img src="smart_identifier_mock.jpg" alt="Orange Tree twigs" class="guide-card-img">
+                        </div>
+                        <div class="guide-card-content">
+                            <h4 class="guide-card-title" data-en="Orange Tree" data-hi="संतरे का पेड़">Orange Tree</h4>
+                            <p class="guide-card-subtitle" data-en="Twigs & rejected factory peels" data-hi="छंटाई की शाखाएं और संतरे के छिलके">छंटाई की शाखाएं और संतरे के छिलके</p>
+                            <span class="guide-card-hint" data-en="View Recycles →" data-hi="पुनर्चक्रण देखें →">View Recycles →</span>
+                        </div>
+                    </div>
+                    
+                    <div class="guide-card" data-item-id="papaya_plant">
+                        <div class="guide-card-img-wrapper">
+                            <img src="bg_farm.png" alt="Papaya Plant Trunk" class="guide-card-img">
+                        </div>
+                        <div class="guide-card-content">
+                            <h4 class="guide-card-title" data-en="Papaya Plant" data-hi="पपीते का पौधा">Papaya Plant</h4>
+                            <p class="guide-card-subtitle" data-en="Trunks, stems & leaf fibers" data-hi="खोखले तने और पत्तियों के अवशेष">खोखले तने और पत्तियों के अवशेष</p>
+                            <span class="guide-card-hint" data-en="View Recycles →" data-hi="पुनर्चक्रण देखें →">View Recycles →</span>
+                        </div>
+                    </div>
+                    
+                    <div class="guide-card" data-item-id="pomegranate_plant">
+                        <div class="guide-card-img-wrapper">
+                            <img src="hero_bg.png" alt="Pomegranate Peels" class="guide-card-img">
+                        </div>
+                        <div class="guide-card-content">
+                            <h4 class="guide-card-title" data-en="Pomegranate Plant" data-hi="अनार का पौधा">Pomegranate Plant</h4>
+                            <p class="guide-card-subtitle" data-en="Orchard twigs & thick peels" data-hi="टहनियों की छंटाई और मोटे छिलके">टहनियों की छंटाई और मोटे छिलके</p>
+                            <span class="guide-card-hint" data-en="View Recycles →" data-hi="पुनर्चक्रण देखें →">View Recycles →</span>
+                        </div>
+                    </div>
+                    
+                    <div class="guide-card" data-item-id="coconut_tree">
+                        <div class="guide-card-img-wrapper">
+                            <img src="smart_identifier_mock.jpg" alt="Coconut Husk" class="guide-card-img">
+                        </div>
+                        <div class="guide-card-content">
+                            <h4 class="guide-card-title" data-en="Coconut Tree" data-hi="नारियल का पेड़">Coconut Tree</h4>
+                            <p class="guide-card-subtitle" data-en="Husks, shells, fronds" data-hi="नारियल की जटा, छिलके और पत्तियां">नारियल की जटा, छिलके और पत्तियां</p>
+                            <span class="guide-card-hint" data-en="View Recycles →" data-hi="पुनर्चक्रण देखें →">View Recycles →</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SMART WASTE IDENTIFIER (FUTURE SCOPE UI) -->
+                <div class="smart-identifier-container">
+                    <h3 class="section-title" data-en="Future Scope: Smart Waste Identifier" data-hi="भावी कार्यक्षेत्र: स्मार्ट कचरा पहचानकर्ता">Future Scope: Smart Waste Identifier</h3>
+                    <p class="section-subtitle" data-en="Upload a crop residue image to test our simulated computer-vision scanner. It classifies residues and aligns them with market options." data-hi="हमारे सिम्युलेटेड कंप्यूटर-विज़न स्कैनर का परीक्षण करने के लिए एक फसल अवशेष की छवि अपलोड करें। यह अवशेषों को वर्गीकृत करता है और बाजार के विकल्पों के साथ संरेखित करता है।">Upload a crop residue image to test our simulated computer-vision scanner. It classifies residues and aligns them with market options.</p>
+                    
+                    <div class="smart-identifier-grid">
+                        <!-- Dropzone area -->
+                        <div class="scan-dropzone" id="scan-dropzone">
+                            <div class="scan-icon">📤</div>
+                            <p class="scan-text" data-en="Click or Drag agricultural waste image here to test" data-hi="परीक्षण के लिए कृषि कचरे की छवि यहां क्लिक करें या खींचें">Click or Drag agricultural waste image here to test</p>
+                            <p class="scan-hint" data-en="Supported formats: JPG, PNG (Max 5MB)" data-hi="समर्थित प्रारूप: जेपीजी, पीएनजी (अधिकतम 5एमबी)">Supported formats: JPG, PNG (Max 5MB)</p>
+                            <img src="" alt="Scan Preview" class="scan-preview-img" id="scan-preview-img">
+                            <input type="file" id="scan-file-input" style="display: none;" accept="image/*">
+                        </div>
+                        
+                        <!-- Analysis Results Board -->
+                        <div class="scan-results-panel" id="scan-results-panel">
+                            <div class="scan-results-empty">
+                                <div class="scan-empty-icon">📂</div>
+                                <h4 style="font-weight: bold; color: var(--primary-dark);" data-en="Awaiting Waste Scan Input..." data-hi="कचरा स्कैन इनपुट की प्रतीक्षा है...">Awaiting Waste Scan Input...</h4>
+                                <p style="font-size: 0.85rem; margin-top: 5px;" data-en="Upload an image on the left to simulate artificial intelligence processing." data-hi="कृत्रिम बुद्धिमत्ता प्रसंस्करण का अनुकरण करने के लिए बाईं ओर एक छवि अपलोड करें।">Upload an image on the left to simulate artificial intelligence processing.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MARKET OPPORTUNITIES SECTION -->
+        <section class="section" id="market">
+            <div class="container">
+                <h2 class="section-title" data-en="Market Opportunities" data-hi="बाजार के अवसर">Market Opportunities</h2>
+                <p class="section-subtitle" data-en="A guidance directory linking agricultural residue sellers to bio-mass energy plants and recycling industries." data-hi="कृषि अवशेष विक्रेताओं को बायोमास ऊर्जा संयंत्रों और रीसाइक्लिंग उद्योगों से जोड़ने वाली एक मार्गदर्शन निर्देशिका।">A guidance directory linking agricultural residue sellers to bio-mass energy plants and recycling industries.</p>
+                
+                <!-- Potential Industries Grid -->
+                <div class="market-industries">
+                    <h3 class="section-title" data-en="Industrial Demand Sectors" data-hi="औद्योगिक मांग क्षेत्र">Industrial Demand Sectors</h3>
+                    <div class="industry-grid">
+                        <div class="industry-card">
+                            <div class="industry-icon">🔋</div>
+                            <h4 class="industry-name" data-en="Biogas Plants" data-hi="बायोगैस संयंत्र">Biogas Plants</h4>
+                            <p class="industry-desc" data-en="Converts wet vegetable pulps, potato waste, and paddy straw into compressed natural biogas." data-hi="गीले सब्जी के गूदे, आलू के कचरे और धान की पुआल को संपीड़ित प्राकृतिक बायोगैस में परिवर्तित करता है।">Converts wet vegetable pulps, potato waste, and paddy straw into compressed natural biogas.</p>
+                        </div>
+                        <div class="industry-card">
+                            <div class="industry-icon">📄</div>
+                            <h4 class="industry-name" data-en="Paper Mills" data-hi="कागज कारखाने">Paper Mills</h4>
+                            <p class="industry-desc" data-en="Uses bagasse and wheat/rice straw fiber pulp for manufacturing printing sheets and cardboards." data-hi="मुद्रण पत्रों और कार्डबोर्ड के निर्माण के लिए खोई और गेहूं/धान के पुआल फाइबर गूदे का उपयोग करता है।">Uses bagasse and wheat/rice straw fiber pulp for manufacturing printing sheets and cardboards.</p>
+                        </div>
+                        <div class="industry-card">
+                            <div class="industry-icon">📦</div>
+                            <h4 class="industry-name" data-en="Packaging Units" data-hi="पैकेजिंग इकाइयां">Packaging Units</h4>
+                            <p class="industry-desc" data-en="Transforms bagasse fibers, starch, and coconut husks into biodegradable disposable cups and plates." data-hi="गन्ने की खोई के रेशों, स्टार्च और नारियल की जटाओं को बायोडिग्रेडेबल डिस्पोजेबल कप और प्लेटों में बदलता है।">Transforms bagasse fibers, starch, and coconut husks into biodegradable disposable cups and plates.</p>
+                        </div>
+                        <div class="industry-card">
+                            <div class="industry-icon">🐄</div>
+                            <h4 class="industry-name" data-en="Feed Industries" data-hi="पशु चारा उद्योग">Feed Industries</h4>
+                            <p class="industry-desc" data-en="Formulates high-protein cattle block pellets using wheat straw, maize stalks, and tomato pomace." data-hi="गेहूं के भूसे, मक्के के डंठल और टमाटर के कचरे का उपयोग करके उच्च प्रोटीन वाले मवेशियों के पेलेट्स तैयार करता है।">Formulates high-protein cattle block pellets using wheat straw, maize stalks, and tomato pomace.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Directory Registry table -->
+                <div class="market-directory">
+                    <h3 class="section-title" data-en="Genuine Buyer Directory" data-hi="सच्चे खरीदारों की निर्देशिका">Genuine Buyer Directory</h3>
+                    
+                    <div class="directory-header-actions">
+                        <!-- Search input -->
+                        <div class="search-wrapper">
+                            <span class="search-icon-btn">🔍</span>
+                            <input type="text" id="company-search" class="search-input" data-en-placeholder="Search waste type or company..." data-hi-placeholder="कचरा प्रकार या कंपनी खोजें..." placeholder="Search waste type or company...">
+                        </div>
+                        
+                        <!-- Filters -->
+                        <div class="filter-wrapper">
+                            <select id="waste-type-filter" class="filter-select">
+                                <option value="all" data-en="All Residues" data-hi="सभी अवशेष">All Residues</option>
+                                <option value="Straw" data-en="Straw & Stalks" data-hi="पुआल और डंठल">Straw & Stalks</option>
+                                <option value="Bagasse" data-en="Sugarcane Bagasse" data-hi="गन्ने की खोई">Sugarcane Bagasse</option>
+                                <option value="Peels" data-en="Fruit/Veg Peels" data-hi="फलों/सब्जियों के छिलके">Fruit/Veg Peels</option>
+                                <option value="Husk" data-en="Coconut Husk" data-hi="नारियल की जटा">Coconut Husk</option>
+                            </select>
+                            
+                            <select id="demand-filter" class="filter-select">
+                                <option value="all" data-en="All Demand Levels" data-hi="सभी मांग स्तर">All Demand Levels</option>
+                                <option value="high" data-en="High Demand" data-hi="उच्च मांग">High Demand</option>
+                                <option value="medium" data-en="Medium Demand" data-hi="मध्यम मांग">Medium Demand</option>
+                                <option value="low" data-en="Low Demand" data-hi="कम मांग">Low Demand</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Company Cards Directory -->
+                    <div class="directory-list">
+                        <!-- Card 1 -->
+                        <div class="directory-item">
+                            <div class="company-main-info">
+                                <span class="company-name">National Fertilizers Limited</span>
+                                <span class="waste-accepted-badge" data-en="Accepts: Soybean Residue, Wheat Straw" data-hi="स्वीकार करता है: सोयाबीन अवशेष, गेहूं भूसा">Accepts: Soybean Residue, Wheat Straw</span>
+                            </div>
+                            <div class="company-contact-info">
+                                <div class="contact-line"><span>📧</span> <a href="mailto:info@nfl.co.in" class="company-website-link">info@nfl.co.in</a></div>
+                                <div class="contact-line"><span>📞</span> <span>0755-2578912</span></div>
+                            </div>
+                            <div>
+                                <a href="https://www.nationalfertilizers.com" target="_blank" class="company-website-link">www.nationalfertilizers.com</a>
+                            </div>
+                            <div>
+                                <span class="demand-badge high" data-en="HIGH" data-hi="उच्च">HIGH</span>
+                            </div>
+                            <div class="season-info" data-en="Rabi Season" data-hi="रबी मौसम">Rabi Season</div>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="directory-item">
+                            <div class="company-main-info">
+                                <span class="company-name">GAIL Bio-energy Division</span>
+                                <span class="waste-accepted-badge" data-en="Accepts: Rice Straw (Parali), Mustard Stalk" data-hi="स्वीकार करता है: धान की पराली, सरसों की डंठल">Accepts: Rice Straw (Parali), Mustard Stalk</span>
+                            </div>
+                            <div class="company-contact-info">
+                                <div class="contact-line"><span>📧</span> <a href="mailto:biofuel@gail.co.in" class="company-website-link">biofuel@gail.co.in</a></div>
+                                <div class="contact-line"><span>📞</span> <span>011-26172589</span></div>
+                            </div>
+                            <div>
+                                <a href="https://gailonline.com" target="_blank" class="company-website-link">www.gailonline.com</a>
+                            </div>
+                            <div>
+                                <span class="demand-badge high" data-en="HIGH" data-hi="उच्च">HIGH</span>
+                            </div>
+                            <div class="season-info" data-en="Kharif/Rabi" data-hi="खरीफ/रबी">Kharif/Rabi</div>
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div class="directory-item">
+                            <div class="company-main-info">
+                                <span class="company-name">ITC Paperboards & Specialty Papers</span>
+                                <span class="waste-accepted-badge" data-en="Accepts: Cotton Stalk, Sugarcane Bagasse" data-hi="स्वीकार करता है: कपास की डंठल, गन्ने की खोई">Accepts: Cotton Stalk, Sugarcane Bagasse</span>
+                            </div>
+                            <div class="company-contact-info">
+                                <div class="contact-line"><span>📧</span> <a href="mailto:contactpspd@itc.in" class="company-website-link">contactpspd@itc.in</a></div>
+                                <div class="contact-line"><span>📞</span> <span>040-27841566</span></div>
+                            </div>
+                            <div>
+                                <a href="https://www.itcportal.com" target="_blank" class="company-website-link">www.itcportal.com</a>
+                            </div>
+                            <div>
+                                <span class="demand-badge medium" data-en="MEDIUM" data-hi="मध्यम">MEDIUM</span>
+                            </div>
+                            <div class="season-info" data-en="Year-Round" data-hi="पूरे वर्ष">Year-Round</div>
+                        </div>
+
+                        <!-- Card 4 -->
+                        <div class="directory-item">
+                            <div class="company-main-info">
+                                <span class="company-name">EcoWare Disposable Tableware</span>
+                                <span class="waste-accepted-badge" data-en="Accepts: Sugarcane Bagasse, Coconut Husk" data-hi="स्वीकार करता है: गन्ने की खोई, नारियल की जटा">Accepts: Sugarcane Bagasse, Coconut Husk</span>
+                            </div>
+                            <div class="company-contact-info">
+                                <div class="contact-line"><span>📧</span> <a href="mailto:sales@ecoware.in" class="company-website-link">sales@ecoware.in</a></div>
+                                <div class="contact-line"><span>📞</span> <span>011-41058451</span></div>
+                            </div>
+                            <div>
+                                <a href="https://ecoware.in" target="_blank" class="company-website-link">www.ecoware.in</a>
+                            </div>
+                            <div>
+                                <span class="demand-badge high" data-en="HIGH" data-hi="उच्च">HIGH</span>
+                            </div>
+                            <div class="season-info" data-en="Year-Round" data-hi="पूरे वर्ष">Year-Round</div>
+                        </div>
+
+                        <!-- Card 5 -->
+                        <div class="directory-item">
+                            <div class="company-main-info">
+                                <span class="company-name">MP Bio-Feeds Cooperative</span>
+                                <span class="waste-accepted-badge" data-en="Accepts: Maize Stalk, Potato Peels, Cabbage Outer Leaves" data-hi="स्वीकार करता है: मक्के की डंठल, आलू के छिलके, पत्तागोभी">Accepts: Maize Stalk, Potato Peels, Cabbage Outer Leaves</span>
+                            </div>
+                            <div class="company-contact-info">
+                                <div class="contact-line"><span>📧</span> <a href="mailto:mpfeeds@mp.gov.in" class="company-website-link">mpfeeds@mp.gov.in</a></div>
+                                <div class="contact-line"><span>📞</span> <span>0755-2550143</span></div>
+                            </div>
+                            <div>
+                                <a href="https://mpkrishi.mp.gov.in" target="_blank" class="company-website-link">mpkrishi.mp.gov.in</a>
+                            </div>
+                            <div>
+                                <span class="demand-badge medium" data-en="MEDIUM" data-hi="मध्यम">MEDIUM</span>
+                            </div>
+                            <div class="season-info" data-en="Kharif Season" data-hi="खरीफ मौसम">Kharif Season</div>
+                        </div>
+
+                        <!-- Card 6 -->
+                        <div class="directory-item">
+                            <div class="company-main-info">
+                                <span class="company-name">Vrindavan Organic Fertilizer Unit</span>
+                                <span class="waste-accepted-badge" data-en="Accepts: Onion Skins, Orange Peels, Tomato Pomace" data-hi="स्वीकार करता है: प्याज के छिलके, संतरे के छिलके, टमाटर पल्प">Accepts: Onion Skins, Orange Peels, Tomato Pomace</span>
+                            </div>
+                            <div class="company-contact-info">
+                                <div class="contact-line"><span>📧</span> <a href="mailto:vrindavan@organic.net" class="company-website-link">vrindavan@organic.net</a></div>
+                                <div class="contact-line"><span>📞</span> <span>0761-2641258</span></div>
+                            </div>
+                            <div>
+                                <a href="https://mpkrishi.mp.gov.in" target="_blank" class="company-website-link">mpkrishi.mp.gov.in</a>
+                            </div>
+                            <div>
+                                <span class="demand-badge low" data-en="LOW" data-hi="कम">LOW</span>
+                            </div>
+                            <div class="season-info" data-en="Zaid Season" data-hi="जायद मौसम">Zaid Season</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Important Note -->
+                <div class="market-notice-card">
+                    <h4 class="notice-title">⚠️ <span data-en="Important Guidance Note" data-hi="महत्वपूर्ण मार्गदर्शन सूचना">Important Guidance Note</span></h4>
+                    <p class="notice-text" data-en="This portal serves exclusively as a supportive guidance directory linking farmers to authorized industries. The department of agriculture is not directly involved in negotiations, transportation logistics, or pricing settle agreements. Farmers are encouraged to confirm buyer certification and verify prices before dispatching raw residue loads." data-hi="यह पोर्टल विशेष रूप से किसानों को अधिकृत उद्योगों से जोड़ने वाली एक सहायक मार्गदर्शन निर्देशिका के रूप में कार्य करता है। कृषि विभाग सीधे बातचीत, परिवहन लॉजिस्टिक्स या मूल्य निर्धारण समझौतों में शामिल नहीं है। किसानों को सलाह दी जाती है कि वे कच्चे अवशेषों को भेजने से पहले खरीदार के प्रमाणन की जांच करें और कीमतों की पुष्टि करें।">This portal serves exclusively as a supportive guidance directory linking farmers to authorized industries. The department of agriculture is not directly involved in negotiations, transportation logistics, or pricing settle agreements. Farmers are encouraged to confirm buyer certification and verify prices before dispatching raw residue loads.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- GOVERNMENT SCHEMES SECTION -->
+        <section class="section" id="schemes">
+            <div class="container">
+                <h2 class="section-title" data-en="Government Schemes" data-hi="सरकारी योजनाएं">Government Schemes</h2>
+                <p class="section-subtitle" data-en="Explore direct financial subsidies and development training support initiatives offered by central and state agriculture ministries." data-hi="केंद्रीय और राज्य कृषि मंत्रालयों द्वारा दी जाने वाली प्रत्यक्ष वित्तीय सब्सिडी और विकास प्रशिक्षण सहायता पहलों का पता लगाएं।">Explore direct financial subsidies and development training support initiatives offered by central and state agriculture ministries.</p>
+                
+                <div class="schemes-grid">
+                    <!-- Card 1 -->
+                    <div class="scheme-card" id="crm_scheme">
+                        <span class="scheme-badge subsidy" data-en="SUBSIDY" data-hi="सब्सिडी">SUBSIDY</span>
+                        <h3 class="scheme-title" data-en="Crop Residue Management (CRM) Scheme" data-hi="फसल अवशेष प्रबंधन (सीआरएम) योजना">Crop Residue Management (CRM) Scheme</h3>
+                        <p class="scheme-desc" data-en="Financial support to resolve open stubble burning. Offers large subsidies to purchase tractor-mounted balers, mulchers, seeders, and straw choppers." data-hi="खेतों में पराली जलाने की समस्या को हल करने के लिए वित्तीय सहायता। ट्रैक्टर-माउंटेड बेलर, मल्चर, सीडर और स्ट्रॉ चॉपर खरीदने के लिए बड़ी सब्सिडी प्रदान करता है।">Financial support to resolve open stubble burning. Offers large subsidies to purchase tractor-mounted balers, mulchers, seeders, and straw choppers.</p>
+                        
+                        <div class="scheme-details-list">
+                            <div class="scheme-detail-group">
+                                <div class="scheme-detail-label" data-en="Benefits" data-hi="लाभ">Benefits</div>
+                                <div class="scheme-detail-val" data-en="50% subsidy for individual farmers; up to 80% for Custom Hiring Centers (CHC)." data-hi="व्यक्तिगत किसानों के लिए 50% सब्सिडी; कस्टम हायरिंग सेंटर्स (CHC) के लिए 80% तक।">50% subsidy for individual farmers; up to 80% for Custom Hiring Centers (CHC).</div>
+                            </div>
+                            <div class="scheme-detail-group">
+                                <div class="scheme-detail-label" data-en="Eligibility" data-hi="पात्रता">Eligibility</div>
+                                <div class="scheme-detail-val" data-en="All registered landholding farmers and cooperative groups in Madhya Pradesh." data-hi="मध्य प्रदेश के सभी पंजीकृत भूमिधारक किसान और सहकारी समूह।">All registered landholding farmers and cooperative groups in Madhya Pradesh.</div>
+                            </div>
+                        </div>
+                        
+                        <div class="scheme-actions">
+                            <a href="https://agri-machinery.nic.in" target="_blank" class="btn btn-primary" data-en="Apply Online" data-hi="ऑनलाइन आवेदन करें">Apply Online</a>
+                            <a href="https://agricoop.nic.in" target="_blank" class="btn btn-secondary" data-en="Official Info" data-hi="आधिकारिक जानकारी">Official Info</a>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="scheme-card" id="machinery_scheme">
+                        <span class="scheme-badge machinery" data-en="MACHINERY" data-hi="मशीनरी">MACHINERY</span>
+                        <h3 class="scheme-title" data-en="SMAM - Sub-Mission on Agricultural Mechanization" data-hi="एसएमएएम - कृषि यंत्रीकरण पर उप-मिशन">SMAM - Sub-Mission on Agricultural Mechanization</h3>
+                        <p class="scheme-desc" data-en="Promoting high-tech engineering inputs in farming operations. Funds waste processing, decortication units, shredding blades, and coir weavers." data-hi="कृषि कार्यों में हाई-टेक इंजीनियरिंग इनपुट को बढ़ावा देना। अपशिष्ट प्रसंस्करण, फाइबर निकालने की इकाइयों, कतरने वाले ब्लेड और जटा बुनाई मशीनों को वित्तपोषित करता है।">Promoting high-tech engineering inputs in farming operations. Funds waste processing, decortication units, shredding blades, and coir weavers.</p>
+                        
+                        <div class="scheme-details-list">
+                            <div class="scheme-detail-group">
+                                <div class="scheme-detail-label" data-en="Benefits" data-hi="लाभ">Benefits</div>
+                                <div class="scheme-detail-val" data-en="40% to 60% capital support on post-harvest shredders and sorting conveyor belt machinery." data-hi="कटाई के बाद के श्रेडर और छंटाई कन्वेयर बेल्ट मशीनरी पर 40% से 60% पूंजीगत सहायता।">40% to 60% capital support on post-harvest shredders and sorting conveyor belt machinery.</div>
+                            </div>
+                            <div class="scheme-detail-group">
+                                <div class="scheme-detail-label" data-en="Eligibility" data-hi="पात्रता">Eligibility</div>
+                                <div class="scheme-detail-val" data-en="Individual growers, self-help groups (SHG), and rural cooperatives." data-hi="व्यक्तिगत उत्पादक, स्वयं सहायता समूह (SHG) और ग्रामीण सहकारी समितियां।">Individual growers, self-help groups (SHG), and rural cooperatives.</div>
+                            </div>
+                        </div>
+                        
+                        <div class="scheme-actions">
+                            <a href="https://mpkrishi.mp.gov.in" target="_blank" class="btn btn-primary" data-en="Apply Online" data-hi="ऑनलाइन आवेदन करें">Apply Online</a>
+                            <a href="https://mpkrishi.mp.gov.in" target="_blank" class="btn btn-secondary" data-en="Official Info" data-hi="आधिकारिक जानकारी">Official Info</a>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="scheme-card" id="organic_scheme">
+                        <span class="scheme-badge organic" data-en="ORGANIC" data-hi="जैविक">ORGANIC</span>
+                        <h3 class="scheme-title" data-en="Paramparagat Krishi Vikas Yojana (PKVY)" data-hi="परम्परागत कृषि विकास योजना (पीकेवीवाई)">Paramparagat Krishi Vikas Yojana (PKVY)</h3>
+                        <p class="scheme-desc" data-en="Fosters chemical-free organic agriculture. Promotes recycling crop leaves and vegetable skins into enriched compost pits and bio-manure." data-hi="रसायन मुक्त जैविक कृषि को बढ़ावा देना। फसल की पत्तियों और सब्जियों के छिलकों को समृद्ध खाद गड्ढों और जैव-उर्वरक में रीसायकल करने को बढ़ावा देना।">Fosters chemical-free organic agriculture. Promotes recycling crop leaves and vegetable skins into enriched compost pits and bio-manure.</p>
+                        
+                        <div class="scheme-details-list">
+                            <div class="scheme-detail-group">
+                                <div class="scheme-detail-label" data-en="Benefits" data-hi="लाभ">Benefits</div>
+                                <div class="scheme-detail-val" data-en="Rs. 50,000 per hectare support for organic inputs, compost construction, and certification." data-hi="जैविक इनपुट, खाद निर्माण और प्रमाणीकरण के लिए 50,000 रुपये प्रति हेक्टेयर सहायता।">Rs. 50,000 per hectare support for organic inputs, compost construction, and certification.</div>
+                            </div>
+                            <div class="scheme-detail-group">
+                                <div class="scheme-detail-label" data-en="Eligibility" data-hi="पात्रता">Eligibility</div>
+                                <div class="scheme-detail-val" data-en="Farmers forming clusters of 20 hectares in contiguous rural farm zones." data-hi="समीपवर्ती ग्रामीण कृषि क्षेत्रों में 20 हेक्टेयर का क्लस्टर बनाने वाले किसान।">Farmers forming clusters of 20 hectares in contiguous rural farm zones.</div>
+                            </div>
+                        </div>
+                        
+                        <div class="scheme-actions">
+                            <a href="https://dbtagriculture.mpdage.org" target="_blank" class="btn btn-primary" data-en="Apply Online" data-hi="ऑनलाइन आवेदन करें">Apply Online</a>
+                            <a href="https://pgsindia-ncof.dacnet.nic.in" target="_blank" class="btn btn-secondary" data-en="Official Info" data-hi="आधिकारिक जानकारी">Official Info</a>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="scheme-card" id="biofuel_scheme">
+                        <span class="scheme-badge biofuel" data-en="BIOFUEL" data-hi="जैव ईंधन">BIOFUEL</span>
+                        <h3 class="scheme-title" data-en="National Biofuel Policy Support" data-hi="राष्ट्रीय जैव ईंधन नीति सहायता">National Biofuel Policy Support</h3>
+                        <p class="scheme-desc" data-en="Encourages clean fuel blending ratios. Provides setup capital to build straw bio-ethanol digestion towers and compressed biogas (CBG) processing units." data-hi="स्वच्छ ईंधन सम्मिश्रण अनुपात को प्रोत्साहित करता है। पुआल बायो-इथेनॉल पाचन टावर और संपीड़ित बायोगैस (सीबीजी) प्रसंस्करण इकाइयां बनाने के लिए पूंजी प्रदान करता है।">Encourages clean fuel blending ratios. Provides setup capital to build straw bio-ethanol digestion towers and compressed biogas (CBG) processing units.</p>
+                        
+                        <div class="scheme-details-list">
+                            <div class="scheme-detail-group">
+                                <div class="scheme-detail-label" data-en="Benefits" data-hi="लाभ">Benefits</div>
+                                <div class="scheme-detail-val" data-en="Capital subsidy up to 30% on industrial gasifiers; guaranteed feedstock off-take rates." data-hi="औद्योगिक गैसीफायर पर 30% तक पूंजीगत सब्सिडी; फीडस्टॉक खरीद दरों की गारंटी।">Capital subsidy up to 30% on industrial gasifiers; guaranteed feedstock off-take rates.</div>
+                            </div>
+                            <div class="scheme-detail-group">
+                                <div class="scheme-detail-label" data-en="Eligibility" data-hi="पात्रता">Eligibility</div>
+                                <div class="scheme-detail-val" data-en="Registered MSMEs, entrepreneur collectives, and dairy farmer federations." data-hi="पंजीकृत एमएसएमई, उद्यमी समूह और डेयरी किसान संघ।">Registered MSMEs, entrepreneur collectives, and dairy farmer federations.</div>
+                            </div>
+                        </div>
+                        
+                        <div class="scheme-actions">
+                            <a href="https://mopng.gov.in" target="_blank" class="btn btn-primary" data-en="Apply Online" data-hi="ऑनलाइन आवेदन करें">Apply Online</a>
+                            <a href="https://satat.co.in" target="_blank" class="btn btn-secondary" data-en="Official Info" data-hi="आधिकारिक जानकारी">Official Info</a>
+                        </div>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div class="scheme-card" id="training_scheme">
+                        <span class="scheme-badge training" data-en="TRAINING" data-hi="प्रशिक्षण">TRAINING</span>
+                        <h3 class="scheme-title" data-en="National Agriculture Skill Council (ASCI) Support" data-hi="राष्ट्रीय कृषि कौशल परिषद सहायता">National Agriculture Skill Council (ASCI) Support</h3>
+                        <p class="scheme-desc" data-en="Conducts rural training bootcamps. Focuses on agricultural residue value adding, banana fiber decortication processes, and cocopeat washing." data-hi="ग्रामीण प्रशिक्षण शिविर आयोजित करता है। कृषि अवशेष मूल्यवर्धन, केले के रेशे निकालने की प्रक्रियाओं और कोकोपीट धोने की तकनीकों पर केंद्रित है।">Conducts rural training bootcamps. Focuses on agricultural residue value adding, banana fiber decortication processes, and cocopeat washing.</p>
+                        
+                        <div class="scheme-details-list">
+                            <div class="scheme-detail-group">
+                                <div class="scheme-detail-label" data-en="Benefits" data-hi="लाभ">Benefits</div>
+                                <div class="scheme-detail-val" data-en="Free residential training, certified skill credentials, and daily stipend support." data-hi="निःशुल्क आवासीय प्रशिक्षण, प्रमाणित कौशल क्रेडेंशियल और दैनिक वजीफा सहायता।">Free residential training, certified skill credentials, and daily stipend support.</div>
+                            </div>
+                            <div class="scheme-detail-group">
+                                <div class="scheme-detail-label" data-en="Eligibility" data-hi="पात्रता">Eligibility</div>
+                                <div class="scheme-detail-val" data-en="Rural youths and farmers who have cleared 8th-grade school programs." data-hi="ग्रामीण युवा और किसान जिन्होंने 8वीं कक्षा की स्कूली शिक्षा पूरी की है।">Rural youths and farmers who have cleared 8th-grade school programs.</div>
+                            </div>
+                        </div>
+                        
+                        <div class="scheme-actions">
+                            <a href="http://asci-india.com" target="_blank" class="btn btn-primary" data-en="Apply Online" data-hi="ऑनलाइन आवेदन करें">Apply Online</a>
+                            <a href="http://asci-india.com" target="_blank" class="btn btn-secondary" data-en="Official Info" data-hi="आधिकारिक जानकारी">Official Info</a>
+                        </div>
+                    </div>
+
+                    <!-- Card 6 -->
+                    <div class="scheme-card" id="state_scheme">
+                        <span class="scheme-badge state" data-en="STATE SCHEME" data-hi="राज्य योजना">STATE SCHEME</span>
+                        <h3 class="scheme-title" data-en="MP State Bio-Gas Promotion Yojna" data-hi="मध्य प्रदेश राज्य बायोगैस प्रोत्साहन योजना">MP State Bio-Gas Promotion Yojna</h3>
+                        <p class="scheme-desc" data-en="State-specific initiative to promote household and community biogas digest units. Recycles local cattle manure, crop straws, and kitchen vegetable peels." data-hi="घरेलू और सामुदायिक बायोगैस इकाइयों को बढ़ावा देने की राज्य-विशिष्ट पहल। स्थानीय मवेशियों के गोबर, फसल के भूसे और रसोई की सब्जियों के छिलकों को रीसायकल करती है।">State-specific initiative to promote household and community biogas digest units. Recycles local cattle manure, crop straws, and kitchen vegetable peels.</p>
+                        
+                        <div class="scheme-details-list">
+                            <div class="scheme-detail-group">
+                                <div class="scheme-detail-label" data-en="Benefits" data-hi="लाभ">Benefits</div>
+                                <div class="scheme-detail-val" data-en="Fixed subsidy of Rs. 12,000 to Rs. 22,000 for building concrete digest domes." data-hi="कंक्रीट के बायोगैस डोम के निर्माण के लिए 12,000 रुपये से 22,000 रुपये की निश्चित सब्सिडी।">Fixed subsidy of Rs. 12,000 to Rs. 22,000 for building concrete digest domes.</div>
+                            </div>
+                            <div class="scheme-detail-group">
+                                <div class="scheme-detail-label" data-en="Eligibility" data-hi="पात्रता">Eligibility</div>
+                                <div class="scheme-detail-val" data-en="Any resident family in rural MP with sufficient yard space for structures." data-hi="ग्रामीण मध्य प्रदेश का कोई भी निवासी परिवार जिसके पास ढांचे के लिए पर्याप्त जगह हो।">Any resident family in rural MP with sufficient yard space for structures.</div>
+                            </div>
+                        </div>
+                        
+                        <div class="scheme-actions">
+                            <a href="https://mpkrishi.mp.gov.in" target="_blank" class="btn btn-primary" data-en="Apply Online" data-hi="ऑनलाइन आवेदन करें">Apply Online</a>
+                            <a href="https://mpkrishi.mp.gov.in" target="_blank" class="btn btn-secondary" data-en="Official Info" data-hi="आधिकारिक जानकारी">Official Info</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+          
+        </section>
+
+        <!-- KNOWLEDGE HUB SECTION -->
+        <section class="section" id="knowledge">
+            <div class="container">
+                <h2 class="section-title" data-en="Knowledge Hub" data-hi="ज्ञान केंद्र">Knowledge Hub</h2>
+                <p class="section-subtitle" data-en="Access educational publications, tutorial videos, course catalogs, and training directories." data-hi="शैक्षणिक प्रकाशनों, ट्यूटोरियल वीडियो, पाठ्यक्रम कैटलॉग और प्रशिक्षण निर्देशिकाओं तक पहुंचें।">Access educational publications, tutorial videos, course catalogs, and training directories.</p>
+                
+                <!-- Inner Nav Toggles -->
+                <div class="knowledge-nav">
+                    <button class="knowledge-tab-btn active" data-panel="articles" data-en="Articles & Press" data-hi="लेख और समाचार">Articles & Press</button>
+                    <button class="knowledge-tab-btn" data-panel="videos" data-en="Video Tutorials" data-hi="वीडियो ट्यूटोरियल">Video Tutorials</button>
+                    <button class="knowledge-tab-btn" data-panel="pdfs" data-en="PDF Guidebooks" data-hi="पीडीएफ मार्गदर्शिकाएं">PDF Guidebooks</button>
+                </div>
+
+                <!-- Panel 1: Articles -->
+                <div class="knowledge-panel active" id="articles-panel">
+                    <div class="articles-grid">
+                        <div class="article-card">
+                            <div class="article-img-wrapper">
+                                <img src="hero_bg.png" alt="Crop straw compost" class="article-img">
+                            </div>
+                            <div class="article-content">
+                                <span class="article-date">October 12, 2025</span>
+                                <h4 class="article-title" data-en="How to convert Paddy Straw to Vermicompost" data-hi="धान की पराली को केंचुआ खाद में कैसे बदलें">How to convert Paddy Straw to Vermicompost</h4>
+                                <p class="article-excerpt" data-en="A step-by-step practical guide on decomposing tough paddy straw using earthworms, cow dung slurry, and leaf beds." data-hi="केंचुए, गाय के गोबर के घोल और पत्ती के बेड का उपयोग करके सख्त धान की पराली को विघटित करने पर एक चरण-दर-चरण मार्गदर्शिका।">A step-by-step practical guide on decomposing tough paddy straw using earthworms, cow dung slurry, and leaf beds.</p>
+                                <a href="#" class="article-link" data-en="Read Article →" data-hi="लेख पढ़ें →">Read Article →</a>
+                            </div>
+                        </div>
+                        
+                        <div class="article-card">
+                            <div class="article-img-wrapper">
+                                <img src="smart_identifier_mock.jpg" alt="Biomass briquettes" class="article-img">
+                            </div>
+                            <div class="article-content">
+                                <span class="article-date">November 05, 2025</span>
+                                <h4 class="article-title" data-en="Calorific Value of Mustard Stalks for Biomass" data-hi="बायोमास के लिए सरसों के डंठल का कैलोरी मान">Calorific Value of Mustard Stalks for Biomass</h4>
+                                <p class="article-excerpt" data-en="Scientific validation demonstrating the suitability of using mustard plant stems as a replacement for coal boilers." data-hi="कोयला बॉयलरों के प्रतिस्थापन के रूप में सरसों के पौधे के तनों के उपयोग की उपयुक्तता का वैज्ञानिक प्रमाण।">Scientific validation demonstrating the suitability of using mustard plant stems as a replacement for coal boilers.</p>
+                                <a href="#" class="article-link" data-en="Read Article →" data-hi="लेख पढ़ें →">Read Article →</a>
+                            </div>
+                        </div>
+                        
+                        <div class="article-card">
+                            <div class="article-img-wrapper">
+                                <img src="bg_farm.png" alt="Banana Fiber" class="article-img">
+                            </div>
+                            <div class="article-content">
+                                <span class="article-date">December 20, 2025</span>
+                                <h4 class="article-title" data-en="Commercial Prospects of Banana Fiber Spinning" data-hi="केला फाइबर कताई की व्यावसायिक संभावनाएं">Commercial Prospects of Banana Fiber Spinning</h4>
+                                <p class="article-excerpt" data-en="An economic analysis highlighting startup expenses, machinery costs, and profit loops for rural weaving entrepreneurs." data-hi="ग्रामीण बुनकर उद्यमियों के लिए प्रारंभिक खर्चों, मशीनरी लागतों और लाभ चक्रों को उजागर करने वाला एक आर्थिक विश्लेषण।">An economic analysis highlighting startup expenses, machinery costs, and profit loops for rural weaving entrepreneurs.</p>
+                                <a href="#" class="article-link" data-en="Read Article →" data-hi="लेख पढ़ें →">Read Article →</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Panel 2: Videos -->
+                <div class="knowledge-panel" id="videos-panel">
+                    <div class="videos-grid">
+                        <div class="video-card">
+                            <div class="video-thumb-wrapper">
+                                <img src="hero_bg.png" alt="Play Video" class="video-thumb">
+                                <div class="video-play-btn">▶</div>
+                            </div>
+                            <div class="video-content">
+                                <h4 class="video-title" data-en="Demonstration: Subsidized Baler Machine Operating" data-hi="प्रदर्शन: सब्सिडी वाली बेलर मशीन का संचालन">Demonstration: Subsidized Baler Machine Operating</h4>
+                            </div>
+                        </div>
+                        
+                        <div class="video-card">
+                            <div class="video-thumb-wrapper">
+                                <img src="smart_identifier_mock.jpg" alt="Play Video" class="video-thumb">
+                                <div class="video-play-btn">▶</div>
+                            </div>
+                            <div class="video-content">
+                                <h4 class="video-title" data-en="Tutorial: Aerobic Composting Pit Dimensions" data-hi="ट्यूटोरियल: वायवीय खाद गड्ढे का आकार">Tutorial: Aerobic Composting Pit Dimensions</h4>
+                            </div>
+                        </div>
+                        
+                        <div class="video-card">
+                            <div class="video-thumb-wrapper">
+                                <img src="bg_farm.png" alt="Play Video" class="video-thumb">
+                                <div class="video-play-btn">▶</div>
+                            </div>
+                            <div class="video-content">
+                                <h4 class="video-title" data-en="Interview: Success Story of Biogas Cooperatives" data-hi="साक्षात्कार: बायोगैस सहकारी समितियों की सफलता की कहानी">Interview: Success Story of Biogas Cooperatives</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Panel 3: PDF Guides -->
+                <div class="knowledge-panel" id="pdfs-panel">
+                    <div class="pdfs-list">
+                        <div class="pdf-card">
+                            <div class="pdf-info">
+                                <span class="pdf-icon">📄</span>
+                                <div>
+                                    <h4 class="pdf-meta-title" data-en="Paddy Straw Management Field Guidebook" data-hi="धान की पराली प्रबंधन फील्ड गाइडबुक">Paddy Straw Management Field Guidebook</h4>
+                                    <span class="pdf-meta-desc">PDF | 4.2 MB | Hindi & English</span>
+                                </div>
+                            </div>
+                            <a href="#" class="btn btn-secondary" data-en="Download" data-hi="डाउनलोड">Download</a>
+                        </div>
+                        
+                        <div class="pdf-card">
+                            <div class="pdf-info">
+                                <span class="pdf-icon">📄</span>
+                                <div>
+                                    <h4 class="pdf-meta-title" data-en="Banana Fiber Extraction Machine Manual" data-hi="केला फाइबर निष्कर्षण मशीन मैनुअल">Banana Fiber Extraction Machine Manual</h4>
+                                    <span class="pdf-meta-desc">PDF | 2.8 MB | Hindi & English</span>
+                                </div>
+                            </div>
+                            <a href="#" class="btn btn-secondary" data-en="Download" data-hi="डाउनलोड">Download</a>
+                        </div>
+                        
+                        <div class="pdf-card">
+                            <div class="pdf-info">
+                                <span class="pdf-icon">📄</span>
+                                <div>
+                                    <h4 class="pdf-meta-title" data-en="Directory of Biomass Briquetting Plant MSMEs" data-hi="बायोमास ब्रिकेटिंग प्लांट एमएसएमई की निर्देशिका">Directory of Biomass Briquetting Plant MSMEs</h4>
+                                    <span class="pdf-meta-desc">PDF | 1.5 MB | Hindi</span>
+                                </div>
+                            </div>
+                            <a href="#" class="btn btn-secondary" data-en="Download" data-hi="डाउनलोड">Download</a>
+                        </div>
+                        
+                        <div class="pdf-card">
+                            <div class="pdf-info">
+                                <span class="pdf-icon">📄</span>
+                                <div>
+                                    <h4 class="pdf-meta-title" data-en="Organic Compost Pit Subsidy Form Guidelines" data-hi="जैविक खाद गड्ढा सब्सिडी फॉर्म दिशानिर्देश">Organic Compost Pit Subsidy Form Guidelines</h4>
+                                    <span class="pdf-meta-desc">PDF | 3.1 MB | Hindi & English</span>
+                                </div>
+                            </div>
+                            <a href="#" class="btn btn-secondary" data-en="Download" data-hi="डाउनलोड">Download</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Learning Platforms & Krishi Vigyan Kendras (KVKs) -->
+                <div class="training-section">
+                    <div class="training-grid">
+                        <!-- Online Platforms -->
+                        <div>
+                            <h3 class="training-column-title">🌐 <span data-en="Online Learning Platforms" data-hi="ऑनलाइन शिक्षण मंच">Online Learning Platforms</span></h3>
+                            <div class="training-items">
+                                <div class="training-item-card">
+                                    <h4 class="training-name" data-en="ICAR - e-Krishi Shiksha Portal" data-hi="आईसीएआर - ई-कृषि शिक्षा पोर्टल">ICAR - e-Krishi Shiksha Portal</h4>
+                                    <p class="training-desc" data-en="Government courses on residue recycling, mushroom bed preparation, and vermiculture composting." data-hi="अवशेषों के पुनर्चक्रण, मशरूम बेड तैयार करने और केंचुआ खाद बनाने पर सरकारी पाठ्यक्रम।">Government courses on residue recycling, mushroom bed preparation, and vermiculture composting.</p>
+                                    <a href="https://education.icar.gov.in" target="_blank" class="company-website-link">education.icar.gov.in</a>
+                                </div>
+                                <div class="training-item-card">
+                                    <h4 class="training-name" data-en="SWAYAM - NPTEL Bioenergy Course" data-hi="स्वयं - एनपीटीईएल जैव ऊर्जा पाठ्यक्रम">SWAYAM - NPTEL Bioenergy Course</h4>
+                                    <p class="training-desc" data-en="Academic certification covering solid waste briquettes, methane digestion, and bio-gas plant design models." data-hi="ठोस कचरा ब्रिकेट, मीथेन पाचन और बायोगैस संयंत्र डिजाइन मॉडल को कवर करने वाला अकादमिक प्रमाणन।">Academic certification covering solid waste briquettes, methane digestion, and bio-gas plant design models.</p>
+                                    <a href="https://swayam.gov.in" target="_blank" class="company-website-link">swayam.gov.in</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Offline Centers in MP -->
+                        <div>
+                            <h3 class="training-column-title">🏢 <span data-en="Offline Training Centers (KVK)" data-hi="ऑफलाइन प्रशिक्षण केंद्र (केवीके)">Offline Training Centers (KVK)</span></h3>
+                            <div class="training-items">
+                                <div class="training-item-card">
+                                    <h4 class="training-name" data-en="Krishi Vigyan Kendra - Bhopal" data-hi="कृषि विज्ञान केंद्र - भोपाल">Krishi Vigyan Kendra - Bhopal</h4>
+                                    <p class="training-desc" data-en="Practical demonstrations on baling machines, residue decomposition pits, and dairy silage." data-hi="बेलिंग मशीनों, अवशेषों के अपघटन गड्ढों और डेयरी साइलेज पर व्यावहारिक प्रदर्शन।">Practical demonstrations on baling machines, residue decomposition pits, and dairy silage.</p>
+                                    <div class="training-address">📍 Nabibagh, Berasia Road, Bhopal, MP - 462038</div>
+                                    <div class="training-phone">📞 0755-2733325</div>
+                                </div>
+                                <div class="training-item-card">
+                                    <h4 class="training-name" data-en="Krishi Vigyan Kendra - Jabalpur" data-hi="कृषि विज्ञान केंद्र - जबलपुर">Krishi Vigyan Kendra - Jabalpur</h4>
+                                    <p class="training-desc" data-en="Workshops focusing on wheat straw enrichment feed and paper bag production from cotton stalks." data-hi="गेहूं के भूसे से समृद्ध चारा बनाने और कपास की डंठल से पेपर बैग उत्पादन पर केंद्रित कार्यशालाएं।">Workshops focusing on wheat straw enrichment feed and paper bag production from cotton stalks.</p>
+                                    <div class="training-address">📍 JNKVV Campus, Adhartal, Jabalpur, MP - 482004</div>
+                                    <div class="training-phone">📞 0761-2681124</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Accordions -->
+                <div class="faq-section">
+                    <h3 class="section-title" data-en="Frequently Asked Questions (FAQ)" data-hi="अक्सर पूछे जाने वाले प्रश्न (FAQ)">Frequently Asked Questions (FAQ)</h3>
+                    
+                    <div class="faq-container">
+                        <div class="faq-item">
+                            <div class="faq-header">
+                                <span class="faq-question" data-en="Why is stubble burning banned, and what are the penalties?" data-hi="पराली जलाने पर प्रतिबंध क्यों है, और इसके दंड क्या हैं?">Why is stubble burning banned, and what are the penalties?</span>
+                                <span class="faq-icon">▼</span>
+                            </div>
+                            <div class="faq-content">
+                                <p class="faq-answer" data-en="Burning parali destroys vital nitrogen, phosphorus, and potassium nutrients in the soil. It also contributes to dense seasonal fog, affecting public health. Under state environmental laws, field burning is punishable by fines starting from Rs. 2,500 up to Rs. 15,000 per violation." data-hi="पराली जलाने से मिट्टी में मौजूद नाइट्रोजन, फास्फोरस और पोटेशियम जैसे महत्वपूर्ण पोषक तत्व नष्ट हो जाते हैं। यह सार्वजनिक स्वास्थ्य को प्रभावित करने वाले घने मौसमी कोहरे में भी योगदान देता है। राज्य पर्यावरण कानूनों के तहत, खेत जलाने पर प्रति उल्लंघन 2,500 रुपये से लेकर 15,000 रुपये तक के जुर्माने का प्रावधान है।">Burning parali destroys vital nitrogen, phosphorus, and potassium nutrients in the soil. It also contributes to dense seasonal fog, affecting public health. Under state environmental laws, field burning is punishable by fines starting from Rs. 2,500 up to Rs. 15,000 per violation.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item">
+                            <div class="faq-header">
+                                <span class="faq-question" data-en="How can I apply for subsidized residue machines?" data-hi="मैं रियायती अवशेष मशीनों के लिए आवेदन कैसे कर सकता हूँ?">How can I apply for subsidized residue machines?</span>
+                                <span class="faq-icon">▼</span>
+                            </div>
+                            <div class="faq-content">
+                                <p class="faq-answer" data-en="Farmers can apply online via the Centralized Agri-Machinery DBT Portal (agri-machinery.nic.in) or submit records to their local District Agriculture Office. Subsidies range from 50% for individuals up to 80% for forming Custom Hiring Cooperatives (CHC)." data-hi="किसान केंद्रीकृत कृषि-मशीनरी डीबीटी पोर्टल (agri-machinery.nic.in) के माध्यम से ऑनलाइन आवेदन कर सकते हैं या अपने स्थानीय जिला कृषि कार्यालय में दस्तावेज जमा कर सकते हैं। सब्सिडी व्यक्तिगत किसानों के लिए 50% से लेकर कस्टम हायरिंग सहकारी समितियों (CHC) के लिए 80% तक है।">Farmers can apply online via the Centralized Agri-Machinery DBT Portal (agri-machinery.nic.in) or submit records to their local District Agriculture Office. Subsidies range from 50% for individuals up to 80% for forming Custom Hiring Cooperatives (CHC).</p>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item">
+                            <div class="faq-header">
+                                <span class="faq-question" data-en="What is the minimum landholding required for PKVY organic farming?" data-hi="पीकेवीवाई जैविक खेती के लिए आवश्यक न्यूनतम भूमि जोत क्या है?">What is the minimum landholding required for PKVY organic farming?</span>
+                                <span class="faq-icon">▼</span>
+                            </div>
+                            <div class="faq-content">
+                                <p class="faq-answer" data-en="The Paramparagat Krishi Vikas Yojana (PKVY) operates on a cluster approach. A cluster must consist of at least 20 or more farmers owning contiguous lands totaling 20 hectares. No single individual needs to own the entire block." data-hi="परम्परागत कृषि विकास योजना (PKVY) क्लस्टर दृष्टिकोण पर काम करती है। एक क्लस्टर में कम से कम 20 या अधिक किसान होने चाहिए जिनकी कुल 20 हेक्टेयर समीपवर्ती भूमि हो। किसी एक व्यक्ति के पास पूरा ब्लॉक होना आवश्यक नहीं है।">The Paramparagat Krishi Vikas Yojana (PKVY) operates on a cluster approach. A cluster must consist of at least 20 or more farmers owning contiguous lands totaling 20 hectares. No single individual needs to own the entire block.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item">
+                            <div class="faq-header">
+                                <span class="faq-question" data-en="How do I sell agricultural residues to corporate buyers?" data-hi="मैं कॉर्पोरेट खरीदारों को कृषि अवशेष कैसे बेचूं?">How do I sell agricultural residues to corporate buyers?</span>
+                                <span class="faq-icon">▼</span>
+                            </div>
+                            <div class="faq-content">
+                                <p class="faq-answer" data-en="Review the 'Market Guidance' directory on our portal. Reach out to the listed companies based on the waste type you produce (e.g. GAIL for parali, EcoWare for bagasse, NFL for soybean straw). Ensure residues are collected, baled, and meet moisture limits before logistics are arranged." data-hi="हमारे पोर्टल पर 'बाजार मार्गदर्शन' निर्देशिका की समीक्षा करें। आपके द्वारा उत्पादित कचरे के प्रकार के आधार पर सूचीबद्ध कंपनियों से संपर्क करें (जैसे पराली के लिए गेल, खोई के लिए इकोवेयर, सोयाबीन भूसे के लिए एनएफएल)। सुनिश्चित करें कि परिवहन की व्यवस्था करने से पहले अवशेषों को एकत्र कर लिया गया है, गट्ठर बना लिए गए हैं और वे नमी की सीमा को पूरा करते हैं।">Review the 'Market Guidance' directory on our portal. Reach out to the listed companies based on the waste type you produce (e.g. GAIL for parali, EcoWare for bagasse, NFL for soybean straw). Ensure residues are collected, baled, and meet moisture limits before logistics are arranged.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section class="section" id="contact">
+            <div class="container">
+                <h2 class="section-title" data-en="Contact Department" data-hi="विभाग से संपर्क करें">Contact Department</h2>
+                <p class="section-subtitle" data-en="Submit your queries directly to the Agriculture Residue Management Directorate." data-hi="अपने प्रश्न सीधे कृषि अवशेष प्रबंधन निदेशालय को भेजें।">Submit your queries directly to the Agriculture Residue Management Directorate.</p>
+                
+                <div class="contact-grid">
+                    <!-- Left info side -->
+                    <div class="contact-info-panel">
+                        <div class="contact-info-card">
+                            <div class="contact-card-icon">📍</div>
+                            <div>
+                                <h4 class="contact-card-title" data-en="Directorate Headquarters" data-hi="निदेशालय मुख्यालय">Directorate Headquarters</h4>
+                                <p class="contact-card-value" data-en="Vindhyachal Bhawan, Arera Hills, Bhopal, Madhya Pradesh - 462011" data-hi="विंध्याचल भवन, अरेरा हिल्स, भोपाल, मध्य प्रदेश - 462011">Vindhyachal Bhawan, Arera Hills, Bhopal, Madhya Pradesh - 462011</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info-card">
+                            <div class="contact-card-icon">📞</div>
+                            <div>
+                                <h4 class="contact-card-title" data-en="Department Support Desk" data-hi="विभाग सहायता डेस्क">Department Support Desk</h4>
+                                <p class="contact-card-value">0755-2761234 / 2761235<br><span data-en="Toll-Free Kisan Helpline" data-hi="टोल-फ्री किसान हेल्पलाइन">Toll-Free Kisan Helpline</span>: 1800-180-1551</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info-card">
+                            <div class="contact-card-icon">📧</div>
+                            <div>
+                                <h4 class="contact-card-title" data-en="Official Correspondence Email" data-hi="आधिकारिक पत्राचार ईमेल">Official Correspondence Email</h4>
+                                <p class="contact-card-value"><a href="mailto:diragri@mp.gov.in" class="company-website-link">diragri@mp.gov.in</a></p>
+                            </div>
+                        </div>
+                        
+                        <!-- Simulated Map Wrapper -->
+                        <div class="contact-map-wrapper">
+                            <!-- Premium styled simulated Google Map focusing on Vindhyachal Bhawan Bhopal -->
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3666.3040989264424!2d77.4143494751346!3d23.23204907902972!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x397c42700b5bb02f%3A0xe54e38e1b6f00844!2sVindhyachal%20Bhawan!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" allowfullscreen="" loading="lazy"></iframe>
+                        </div>
+                    </div>
+
+                    <!-- Right Form Side -->
+                    <div class="contact-form-panel">
+                        <h4 class="form-title" data-en="Submit Inquiry Form" data-hi="पूछताछ फॉर्म जमा करें">Submit Inquiry Form</h4>
+                        
+                        <form id="contact-form" novalidate>
+                            <div class="form-group-row">
+                                <div class="form-group no-margin">
+                                    <label class="form-label" for="contact-name" data-en="Full Name" data-hi="पूरा नाम">Full Name</label>
+                                    <input type="text" id="contact-name" class="form-control" data-en-placeholder="Enter your name" data-hi-placeholder="अपना नाम दर्ज करें" placeholder="Enter your name" required>
+                                    <span class="invalid-feedback" data-en="Full name is required." data-hi="पूरा नाम आवश्यक है।">Full name is required.</span>
+                                </div>
+                                <div class="form-group no-margin">
+                                    <label class="form-label" for="contact-mobile" data-en="Mobile Number" data-hi="मोबाइल नंबर">Mobile Number</label>
+                                    <input type="tel" id="contact-mobile" class="form-control" data-en-placeholder="10-digit mobile number" data-hi-placeholder="10-अंकीय मोबाइल नंबर" placeholder="10-digit mobile number" required>
+                                    <span class="invalid-feedback" data-en="A valid mobile number is required." data-hi="एक वैध मोबाइल नंबर आवश्यक है।">A valid mobile number is required.</span>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="contact-district" data-en="Select District (MP)" data-hi="जिला चुनें (मध्य प्रदेश)">Select District (MP)</label>
+                                <select id="contact-district" class="form-control" required>
+                                    <option value="" data-en="-- Select District --" data-hi="-- जिला चुनें --">-- Select District --</option>
+                                    <option value="Bhopal">Bhopal</option>
+                                    <option value="Indore">Indore</option>
+                                    <option value="Jabalpur">Jabalpur</option>
+                                    <option value="Gwalior">Gwalior</option>
+                                    <option value="Ujjain">Ujjain</option>
+                                    <option value="Sagar">Sagar</option>
+                                    <option value="Rewa">Rewa</option>
+                                    <option value="Satna">Satna</option>
+                                </select>
+                                <span class="invalid-feedback" data-en="District selection is required." data-hi="जिले का चयन आवश्यक है।">District selection is required.</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="contact-message" data-en="Message / Inquiry Details" data-hi="संदेश / पूछताछ विवरण">Message / Inquiry Details</label>
+                                <textarea id="contact-message" rows="5" class="form-control" data-en-placeholder="Write your message here..." data-hi-placeholder="अपना संदेश यहाँ लिखें..." placeholder="Write your message here..." required></textarea>
+                                <span class="invalid-feedback" data-en="Message content is required." data-hi="संदेश सामग्री आवश्यक है।">Message content is required.</span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary" style="width: 100%; padding: 14px;" data-en="Submit Inquiry" data-hi="पूछताछ जमा करें">Submit Inquiry</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEEDBACK SECTION -->
+        <section class="section" id="feedback">
+            <div class="container">
+                <h2 class="section-title" data-en="Farmer Feedback" data-hi="किसान प्रतिक्रिया">Farmer Feedback</h2>
+                <p class="section-subtitle" data-en="Share your suggestions and rate this portal to help us improve." data-hi="हमें बेहतर बनाने में मदद करने के लिए अपने सुझाव साझा करें और इस पोर्टल को रेट करें।">Share your suggestions and rate this portal to help us improve.</p>
+                
+                <div class="feedback-container">
+                    <div class="feedback-intro">
+                        <h4 class="feedback-intro-title" data-en="Your Voice Matters" data-hi="आपकी आवाज महत्वपूर्ण है">Your Voice Matters</h4>
+                        <p class="feedback-intro-desc" data-en="We review agricultural submissions daily to adjust schemes and support structures." data-hi="हम योजनाओं और सहायता संरचनाओं को समायोजित करने के लिए प्रतिदिन कृषि प्रस्तुतियों की समीक्षा करते हैं।">We review agricultural submissions daily to adjust schemes and support structures.</p>
+                    </div>
+
+                    <form id="feedback-form" class="feedback-form" novalidate>
+                        <!-- Star rating selector -->
+                        <div class="rating-group-wrapper">
+                            <span class="rating-label" data-en="Rate Portal Performance" data-hi="पोर्टल प्रदर्शन को रेट करें">Rate Portal Performance</span>
+                            <div class="star-rating">
+                                <input type="radio" id="star5" name="rating" value="5"><label for="star5">★</label>
+                                <input type="radio" id="star4" name="rating" value="4"><label for="star4">★</label>
+                                <input type="radio" id="star3" name="rating" value="3"><label for="star3">★</label>
+                                <input type="radio" id="star2" name="rating" value="2"><label for="star2">★</label>
+                                <input type="radio" id="star1" name="rating" value="1"><label for="star1">★</label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="feedback-name" data-en="Full Name" data-hi="पूरा नाम">Full Name</label>
+                            <input type="text" id="feedback-name" class="form-control" data-en-placeholder="Enter your name" data-hi-placeholder="अपना नाम दर्ज करें" placeholder="Enter your name" required>
+                            <span class="invalid-feedback" data-en="Full name is required." data-hi="पूरा नाम आवश्यक है।">Full name is required.</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="feedback-suggestion" data-en="Suggestions & Comments" data-hi="सुझाव और टिप्पणियां">Suggestions & Comments</label>
+                            <textarea id="feedback-suggestion" rows="4" class="form-control" data-en-placeholder="Enter your suggestions here..." data-hi-placeholder="अपने सुझाव यहाँ दर्ज करें..." placeholder="Enter your suggestions here..." required></textarea>
+                            <span class="invalid-feedback" data-en="Suggestions content is required." data-hi="सुझाव सामग्री आवश्यक है।">Suggestions content is required.</span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" data-en="Submit Feedback" data-hi="प्रतिक्रिया भेजें">Submit Feedback</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER SECTION -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div>
+                <div class="footer-logo">
+                    <img src="logo.png" alt="AWU Logo" class="footer-logo-img">
+                    <span class="footer-logo-name">AWU Portal</span>
+                </div>
+                <p class="footer-desc" data-en="The Agriculture Waste Usage Portal (AWU) is an official initiative of the Department of Agriculture, Government of Madhya Pradesh, focusing on recycling crop, fruit, and vegetable residues into value-added materials and bioenergy." data-hi="कृषि अपशिष्ट उपयोग पोर्टल (AWU) कृषि विभाग, मध्य प्रदेश सरकार की एक आधिकारिक पहल है, जो फसल, फल और सब्जी अवशेषों को मूल्य वर्धित सामग्री और जैव ऊर्जा में रीसायकल करने पर केंद्रित है।">The Agriculture Waste Usage Portal (AWU) is an official initiative of the Department of Agriculture, Government of Madhya Pradesh, focusing on recycling crop, fruit, and vegetable residues into value-added materials and bioenergy.</p>
+            </div>
+            
+            <div>
+                <h4 class="footer-title" data-en="Quick Links" data-hi="त्वरित लिंक">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a class="footer-nav-link" data-target="home" data-en="Home" data-hi="मुख्य पृष्ठ">Home</a></li>
+                    <li><a class="footer-nav-link" data-target="about" data-en="About Portal" data-hi="पोर्टल के बारे में">About Portal</a></li>
+                    <li><a class="footer-nav-link" data-target="guide" data-en="Waste Guide" data-hi="कचरा मार्गदर्शिका">Waste Guide</a></li>
+                    <li><a class="footer-nav-link" data-target="market" data-en="Market Guidance" data-hi="बाजार मार्गदर्शन">Market Guidance</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <h4 class="footer-title" data-en="Support Schemes" data-hi="सहायता योजनाएं">Support Schemes</h4>
+                <ul class="footer-links">
+                    <li><a class="footer-nav-link" data-target="schemes" data-en="CRM Subsidy" data-hi="सीआरएम सब्सिडी">CRM Subsidy</a></li>
+                    <li><a class="footer-nav-link" data-target="schemes" data-en="SMAM Mechanization" data-hi="एसएमएएम यंत्रीकरण">SMAM Mechanization</a></li>
+                    <li><a class="footer-nav-link" data-target="schemes" data-en="PKVY Organic" data-hi="पीकेवीवाई जैविक">PKVY Organic</a></li>
+                    <li><a class="footer-nav-link" data-target="knowledge" data-en="KVK Centers" data-hi="केवीके केंद्र">KVK Centers</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="footer-title" data-en="Official Contacts" data-hi="आधिकारिक संपर्क">Official Contacts</h4>
+                <div class="footer-contact-info">
+                    <div class="footer-contact-item">
+                        <span class="footer-contact-icon">📍</span>
+                        <span data-en="Directorate of Agriculture, Bhopal, MP" data-hi="कृषि निदेशालय, भोपाल, मध्य प्रदेश">Directorate of Agriculture, Bhopal, MP</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <span class="footer-contact-icon">📞</span>
+                        <span>0755-2761234</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <span class="footer-contact-icon">📧</span>
+                        <span>diragri@mp.gov.in</span>
+                    </div>
+                    
+                    <!-- Social icons -->
+                    <div class="footer-socials">
+                        <a href="#" class="footer-social-icon">f</a>
+                        <a href="#" class="footer-social-icon">t</a>
+                        <a href="#" class="footer-social-icon">in</a>
+                        <a href="#" class="footer-social-icon">yt</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div data-en="© 2026 Directorate of Agriculture, Government of Madhya Pradesh. All Rights Reserved." data-hi="© 2026 कृषि निदेशालय, मध्य प्रदेश सरकार। सर्वाधिकार सुरक्षित।">© 2026 Directorate of Agriculture, Government of Madhya Pradesh. All Rights Reserved.</div>
+            <div class="footer-bottom-links">
+                <a href="#" data-en="Privacy Policy" data-hi="गोपनीयता नीति">Privacy Policy</a>
+                <a href="#" data-en="Terms of Service" data-hi="सेवा की शर्तें">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Details Modal drawer for Waste Guide items -->
+    <div class="modal-overlay" id="waste-details-modal">
+        <div class="modal-content animate-fade-in-up">
+            <button class="modal-close-btn" id="modal-close">×</button>
+            <div class="modal-hero-img-wrapper">
+                <img src="" alt="Waste detail" class="modal-hero-img" id="modal-img">
+            </div>
+            
+            <div class="modal-body">
+                <div class="modal-header-info">
+                    <h3 class="modal-title" id="modal-title">Waste Title</h3>
+                    <span class="modal-category-badge" id="modal-category-badge">Crop Waste</span>
+                </div>
+                
+                <div class="modal-section">
+                    <h4 class="modal-section-title" data-en="Description of Residue" data-hi="अवशेष का विवरण">Description of Residue</h4>
+                    <p class="modal-section-content" id="modal-produced">Description text goes here...</p>
+                </div>
+                
+                <div class="modal-section">
+                    <h4 class="modal-section-title" data-en="Possible Uses" data-hi="संभावित उपयोग">Possible Uses</h4>
+                    <div class="uses-tags-container" id="modal-uses">
+                        <!-- Filled dynamically -->
+                    </div>
+                </div>
+                
+                <div class="modal-section">
+                    <div class="guide-columns">
+                        <!-- Benefits -->
+                        <div class="guide-column-card benefits-card">
+                            <h5 class="column-title"><span data-en="Benefits" data-hi="लाभ">Benefits</span></h5>
+                            <ul class="column-list" id="modal-benefits">
+                                <!-- Filled dynamically -->
+                            </ul>
+                        </div>
+                        
+                        <!-- Precautions -->
+                        <div class="guide-column-card precautions-card">
+                            <h5 class="column-title"><span data-en="Precautions" data-hi="सावधानियां">Precautions</span></h5>
+                            <ul class="column-list" id="modal-precautions">
+                                <!-- Filled dynamically -->
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Action Route links -->
+                <div class="modal-actions">
+                    <button class="btn btn-primary" id="modal-action-scheme" data-en="View Government Schemes" data-hi="सरकारी योजनाएं देखें">View Government Schemes</button>
+                    <button class="btn btn-secondary" id="modal-action-market" data-en="View Market Opportunities" data-hi="बाजार के अवसर देखें">View Market Opportunities</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Alert toast wrapper container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <!-- Script inclusion -->
+    <script src="app.js"></script>
+</body>
+</html>

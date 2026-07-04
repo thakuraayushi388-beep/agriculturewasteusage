@@ -1,0 +1,321 @@
+/* Responsive Styles for AWU Portal */
+
+/* Tablet Breakpoint (below 1024px) */
+@media (max-width: 1024px) {
+    .highlights-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+    
+    .showcase-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+    
+    .taxonomy-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .industry-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .schemes-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .articles-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .videos-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .guide-items-container.active {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .directory-item {
+        grid-template-columns: 1.5fr 1.5fr 1fr 1fr;
+    }
+    .directory-item .action-info {
+        grid-column: span 4;
+        text-align: right;
+    }
+}
+
+/* Mobile Nav Breakpoint (below 992px) */
+@media (max-width: 992px) {
+    .header {
+        padding: 0 6%;
+    }
+    
+    /* Hamburger Menu Trigger */
+    .hamburger {
+        display: flex;
+    }
+    
+    /* Sliding Nav Drawer */
+    .nav-menu {
+        position: fixed;
+        top: 80px;
+        right: -100%;
+        width: 300px;
+        height: calc(100vh - 80px);
+        background-color: var(--background-light);
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 40px;
+        gap: 25px;
+        box-shadow: -10px 10px 30px rgba(0, 0, 0, 0.05);
+        transition: var(--transition-slow);
+        z-index: 100;
+        border-left: 1px solid var(--accent-light);
+        overflow-y: auto;
+    }
+    
+    .header.scrolled .nav-menu {
+        top: 70px;
+        height: calc(100vh - 70px);
+        background-color: var(--primary-dark);
+        border-left-color: rgba(255, 255, 255, 0.1);
+    }
+    
+    .nav-menu.active {
+        right: 0;
+    }
+    
+    /* Hamburger states */
+    .hamburger.active span:nth-child(1) {
+        transform: rotate(45deg) translate(5px, 5px);
+    }
+    
+    .hamburger.active span:nth-child(2) {
+        opacity: 0;
+    }
+    
+    .hamburger.active span:nth-child(3) {
+        transform: rotate(-45deg) translate(6px, -6px);
+    }
+    
+    .nav-link {
+        width: 100%;
+        padding: 12px 16px;
+        font-size: 1.1rem;
+        border-bottom: 1px dashed rgba(0, 0, 0, 0.06);
+    }
+    
+    .header.scrolled .nav-link {
+        border-bottom-color: rgba(255, 255, 255, 0.08);
+    }
+    
+    .lang-switcher {
+        width: 100%;
+        justify-content: center;
+        margin-top: 10px;
+    }
+    
+    /* Layout structural grids */
+    .about-intro-grid,
+    .smart-identifier-grid,
+    .training-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+    
+    .about-intro-img-wrapper {
+        height: 300px;
+    }
+}
+
+/* Mobile Breakpoint (below 768px) */
+@media (max-width: 768px) {
+    .section {
+        padding: 80px 5% 60px;
+    }
+    
+    .section-title {
+        font-size: 1.8rem;
+    }
+    
+    .section-subtitle {
+        font-size: 0.95rem;
+        margin-bottom: 30px;
+    }
+    
+    /* Shutter Text scaling */
+    .shutter-title {
+        font-size: 2.2rem;
+    }
+    
+    .shutter-tagline {
+        font-size: 1.1rem;
+        margin-bottom: 25px;
+    }
+    
+    /* Hero Content scaling */
+    .hero-title {
+        font-size: 2.2rem;
+    }
+    
+    .hero-description {
+        font-size: 1rem;
+        margin-bottom: 30px;
+    }
+    
+    .hero-buttons {
+        flex-direction: column;
+        gap: 12px;
+        width: 100%;
+    }
+    
+    .hero-buttons .btn {
+        width: 100%;
+    }
+    
+    /* Card layouts down to single columns */
+    .highlights-grid,
+    .showcase-grid,
+    .taxonomy-grid,
+    .industry-grid,
+    .schemes-grid,
+    .articles-grid,
+    .videos-grid,
+    .pdfs-list {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .guide-items-container.active {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+    
+    .directory-item {
+        grid-template-columns: 1fr;
+        padding: 20px;
+        gap: 12px;
+    }
+    
+    .directory-item .action-info {
+        grid-column: span 1;
+        text-align: left;
+        margin-top: 5px;
+    }
+    
+    .directory-item .action-info .btn {
+        width: 100%;
+    }
+    
+    /* About sections */
+    .about-challenges {
+        padding: 30px 20px;
+    }
+    
+    .challenges-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .mission-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .mission-item {
+        padding: 20px;
+    }
+    
+    /* Modal layout adjustments */
+    .modal-hero-img-wrapper {
+        height: 200px;
+    }
+    
+    .modal-body {
+        padding: 25px;
+    }
+    
+    .modal-title {
+        font-size: 1.6rem;
+    }
+    
+    .guide-columns {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    
+    .modal-actions {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    /* Smart identifier upload layout */
+    .smart-identifier-container {
+        padding: 25px;
+    }
+    
+    .scan-dropzone {
+        height: 220px;
+    }
+    
+    .scan-results-panel {
+        padding: 20px;
+    }
+    
+    .scan-actions {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .scan-actions .btn {
+        width: 100%;
+    }
+    
+    /* Footer layout */
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+    
+    /* Form fields columns */
+    .form-group-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+}
+
+/* Very Small Mobile Screen Breakpoint */
+@media (max-width: 480px) {
+    .guide-items-container.active {
+        grid-template-columns: 1fr;
+    }
+    
+    .guide-tabs {
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+    }
+    
+    .guide-tab-btn {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .knowledge-nav {
+        flex-direction: column;
+        gap: 8px;
+        width: 100%;
+    }
+    
+    .knowledge-tab-btn {
+        width: 100%;
+        text-align: center;
+    }
+}

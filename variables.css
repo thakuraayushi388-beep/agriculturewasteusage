@@ -1,0 +1,47 @@
+/* Variables for Agriculture Waste Usage (AWU) Portal */
+
+:root {
+    /* Color Palette */
+    --primary-dark: #1b4332;       /* Deep Forest Green - Main Brand Color */
+    --primary-hover: #143225;
+    --primary-light: #40916c;      /* Vibrant Leaf Green - Secondary Accent */
+    --primary-light-hover: #2d6a4f;
+    --accent-light: #d8f3dc;       /* Very soft light green background tint */
+    --background-light: #f7f9f6;   /* Pistachio white body background */
+    --card-bg: #ffffff;
+    
+    /* Text Colors */
+    --text-primary: #1b1b1b;       /* Soft black for headings */
+    --text-secondary: #3d405b;     /* Dark slate-gray for readability */
+    --text-muted: #6c757d;
+    --text-light: #ffffff;
+    
+    /* Shadows */
+    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.04);
+    --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.06);
+    --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.08);
+    
+    /* Border Radius */
+    --radius-sm: 6px;
+    --radius-md: 12px;
+    --radius-lg: 20px;
+    --radius-round: 50%;
+    
+    /* Transitions */
+    --transition-fast: all 0.2s ease;
+    --transition-normal: all 0.3s ease;
+    --transition-slow: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    
+    /* Typography */
+    --font-family: 'Outfit', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    --font-weight-regular: 400;
+    --font-weight-medium: 500;
+    --font-weight-bold: 700;
+    
+    /* Z-Index Hierarchy */
+    --z-background: -10;
+    --z-content: 10;
+    --z-sticky: 100;
+    --z-modal: 1000;
+    --z-shutter: 9999;
+}

@@ -1,0 +1,117 @@
+/* Animations for Agriculture Waste Usage (AWU) Portal */
+
+/* Shutter Gate Transitions */
+.shutter-left {
+    transition: transform 1.2s cubic-bezier(0.85, 0, 0.15, 1);
+}
+.shutter-right {
+    transition: transform 1.2s cubic-bezier(0.85, 0, 0.15, 1);
+}
+
+.shutter-open .shutter-left {
+    transform: translateX(-100%);
+}
+.shutter-open .shutter-right {
+    transform: translateX(100%);
+}
+
+.shutter-open .shutter-center {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.8);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+/* Page / Tab Section Transitions */
+.section-fade {
+    opacity: 0;
+    transform: translateY(15px);
+    transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+}
+
+.section-fade.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Keyframes */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes scanLine {
+    0% {
+        top: 0%;
+    }
+    50% {
+        top: 100%;
+    }
+    100% {
+        top: 0%;
+    }
+}
+
+@keyframes pulseGreen {
+    0% {
+        box-shadow: 0 0 0 0 rgba(64, 145, 108, 0.4);
+    }
+    70% {
+        box-shadow: 0 0 0 10px rgba(64, 145, 108, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(64, 145, 108, 0);
+    }
+}
+
+/* AI Scanner Scanning Action */
+.scanning-line {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: var(--primary-light);
+    box-shadow: 0 0 8px var(--primary-light), 0 0 15px var(--primary-light);
+    animation: scanLine 3s ease-in-out infinite;
+    z-index: 5;
+    pointer-events: none;
+}
+
+/* Floater Micro-animation */
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-8px); }
+    100% { transform: translateY(0px); }
+}
+
+.float-animation {
+    animation: float 4s ease-in-out infinite;
+}
+
+/* Apply Fades to Elements */
+.animate-fade-in {
+    animation: fadeIn 0.8s ease-out forwards;
+}
+
+.animate-fade-in-up {
+    animation: fadeInUp 0.6s ease-out forwards;
+}
+
+/* Hover effects */
+.hover-card {
+    transition: var(--transition-slow);
+}
+.hover-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-lg);
+}

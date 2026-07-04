@@ -1,0 +1,209 @@
+/* Home Section Styles for AWU Portal */
+
+/* Hero Banner */
+.hero {
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 8%;
+    background-image: linear-gradient(rgba(27, 67, 50, 0.75), rgba(27, 67, 50, 0.85)), url('hero_bg.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: var(--text-light);
+    margin-top: 0;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 900px;
+    z-index: 2;
+}
+
+.hero-tag {
+    font-size: 1.1rem;
+    font-weight: var(--font-weight-medium);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--primary-light);
+    margin-bottom: 20px;
+    display: inline-block;
+    background-color: rgba(64, 145, 108, 0.15);
+    padding: 6px 16px;
+    border-radius: 20px;
+    border: 1px solid rgba(64, 145, 108, 0.3);
+}
+
+.hero-title {
+    font-size: 3.5rem;
+    line-height: 1.2;
+    font-weight: var(--font-weight-bold);
+    margin-bottom: 25px;
+    color: var(--text-light);
+}
+
+.hero-description {
+    font-size: 1.25rem;
+    line-height: 1.7;
+    margin-bottom: 40px;
+    color: #e0eae0;
+    font-weight: 300;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.hero-buttons .btn-secondary {
+    color: var(--text-light);
+    border-color: var(--text-light);
+}
+
+.hero-buttons .btn-secondary:hover {
+    background-color: var(--text-light);
+    color: var(--primary-dark);
+}
+
+/* Quick Highlights Section */
+.highlights-section {
+    padding: 80px 0;
+    background-color: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(10px);
+}
+
+.highlights-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.highlight-card {
+    background: var(--card-bg);
+    border-radius: var(--radius-lg);
+    padding: 35px 25px;
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid rgba(0, 0, 0, 0.03);
+    transition: var(--transition-slow);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+}
+
+.highlight-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-lg);
+    border-bottom: 4px solid var(--primary-light);
+}
+
+.highlight-icon-wrapper {
+    width: 70px;
+    height: 70px;
+    border-radius: var(--radius-round);
+    background-color: var(--accent-light);
+    color: var(--primary-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+    transition: var(--transition-normal);
+}
+
+.highlight-card:hover .highlight-icon-wrapper {
+    background-color: var(--primary-dark);
+    color: var(--text-light);
+}
+
+.highlight-title {
+    font-size: 1.25rem;
+    color: var(--text-primary);
+    font-weight: var(--font-weight-bold);
+    margin-bottom: 12px;
+}
+
+.highlight-desc {
+    font-size: 0.92rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+/* Showcase Image Grid Section */
+.showcase-section {
+    padding: 80px 0;
+}
+
+.showcase-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 45px;
+}
+
+.showcase-card {
+    position: relative;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    height: 380px;
+    box-shadow: var(--shadow-md);
+    cursor: pointer;
+    transition: var(--transition-slow);
+}
+
+.showcase-card:hover {
+    transform: scale(1.02);
+}
+
+.showcase-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition-slow);
+}
+
+.showcase-card:hover .showcase-img {
+    transform: scale(1.1);
+}
+
+.showcase-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(transparent, rgba(27, 67, 50, 0.95));
+    padding: 30px;
+    color: var(--text-light);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    height: 60%;
+    transition: var(--transition-normal);
+}
+
+.showcase-tag {
+    font-size: 0.75rem;
+    font-weight: var(--font-weight-bold);
+    color: var(--primary-light);
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 10px;
+}
+
+.showcase-title {
+    font-size: 1.4rem;
+    font-weight: var(--font-weight-bold);
+    margin-bottom: 10px;
+}
+
+.showcase-desc {
+    font-size: 0.9rem;
+    opacity: 0.85;
+    line-height: 1.5;
+}

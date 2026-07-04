@@ -1,0 +1,83 @@
+/* Feedback Section Styles for AWU Portal */
+
+.feedback-container {
+    max-width: 650px;
+    margin: 40px auto 0;
+    background: var(--card-bg);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    padding: 40px;
+    border: 1px solid rgba(0, 0, 0, 0.03);
+}
+
+.feedback-intro {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.feedback-intro-title {
+    font-size: 1.5rem;
+    font-weight: var(--font-weight-bold);
+    color: var(--primary-dark);
+    margin-bottom: 8px;
+}
+
+.feedback-intro-desc {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+/* Star Rating Selector styling */
+.rating-group-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 25px;
+}
+
+.rating-label {
+    font-size: 0.9rem;
+    font-weight: var(--font-weight-bold);
+    color: var(--text-secondary);
+}
+
+.star-rating {
+    display: flex;
+    flex-direction: row-reverse; /* Reversing so simple sibling selectors work for star highlight */
+    justify-content: center;
+    gap: 8px;
+}
+
+.star-rating input {
+    display: none;
+}
+
+.star-rating label {
+    font-size: 2.2rem;
+    color: #e0e0e0;
+    cursor: pointer;
+    transition: var(--transition-fast);
+}
+
+/* Hover and checked rules */
+.star-rating label:hover,
+.star-rating label:hover ~ label,
+.star-rating input:checked ~ label {
+    color: #ffb703; /* Government gold */
+}
+
+/* Active clicked state overlay green fallback if user prefers brand colors */
+.star-rating input:checked:active ~ label {
+    color: var(--primary-light);
+}
+
+.feedback-form .form-group {
+    margin-bottom: 20px;
+}
+
+.feedback-form .btn {
+    width: 100%;
+    margin-top: 10px;
+    padding: 14px;
+}
